@@ -1,1132 +1,277 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-IN">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Jayshvi Priya Sahu · AI Product Operations</title>
-<meta name="description" content="Jayshvi Priya Sahu, product and AI operations. Product case studies, experience and education.">
-<meta name="claude:search" content="A single-column black and grey personal portfolio for an AI product operations candidate. Profile with Resume, LinkedIn and email buttons under the name, a row of project cards that open case studies and ops teardowns of startups, a featured case study with a before and after chart, an AI workflow loop, selected impact, experience, skills and education.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<style>
-:root{
-  --bg:#000;--card:#0b0b0d;--card2:#111114;--line:#1f1f24;--line2:#2c2c33;
-  --ink:#e4e4e8;--txt:#a3a3ab;--mut:#6e6e77;--soft:#4a4a52;
-}
-*{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth;scroll-padding-top:72px}
-body{margin:0;background:var(--bg);color:var(--txt);font:16px/1.65 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased;overflow-x:clip}
-a{color:inherit}
-h1,h2,h3,h4{color:var(--ink);margin:0;line-height:1.2;letter-spacing:-.01em}
-.wrap{max-width:800px;margin:0 auto;padding:0 22px}
-section{padding:56px 0;border-top:1px solid var(--line)}
-h2{font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:var(--mut);font-weight:600;margin-bottom:22px}
-.lede{font-size:17px;color:var(--txt);margin:0}
-
-/* nav */
-nav{position:sticky;top:0;z-index:20;background:rgba(0,0,0,.82);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
-nav .wrap{display:flex;align-items:center;justify-content:space-between;height:58px}
-.logo{font-weight:800;color:var(--ink);text-decoration:none;letter-spacing:-.02em}
-.logo span{color:var(--mut)}
-nav .links{display:flex;gap:20px;font-size:14px}
-nav .links a{text-decoration:none;color:var(--mut);transition:color .2s}
-nav .links a:hover{color:var(--ink)}
-@media(max-width:640px){nav .links a:not(.k){display:none}}
-
-/* profile */
-.profile{padding:64px 0 48px;border-top:0}
-.pro{display:grid;grid-template-columns:auto 1fr;gap:28px;align-items:center}
-.avatar{all:unset;box-sizing:border-box;cursor:pointer;width:132px;height:132px;border-radius:50%;background:radial-gradient(circle at 30% 25%,#2a2a30,#0d0d10 70%);border:1px solid var(--line2);display:grid;place-items:center;font-weight:800;font-size:34px;color:var(--ink);letter-spacing:-.03em;position:relative}
-.avatar .toon,.avatar .photo{position:absolute;inset:0;width:100%;height:100%;border-radius:50%;display:block;transition:opacity .45s,transform .45s}
-.avatar .photo{object-fit:cover;opacity:0;transform:scale(.92)}
-.avatar.real .photo{opacity:1;transform:none}
-.avatar.real .toon{opacity:0;transform:scale(1.06)}
-.avatar:focus-visible{outline:2px solid #8a8a93;outline-offset:6px}
-.toon .eye{transform-box:fill-box;transform-origin:center;transition:transform .09s}
-.toon.blink .eye{transform:scaleY(.08)}
-.toon .head{transform-box:fill-box;transform-origin:50% 85%;transition:transform .25s ease-out}
-.toon .brow{transition:transform .25s}
-.avatar:hover .toon .brow{transform:translateY(-1.5px)}
-.avatar .hint{position:absolute;left:50%;bottom:-26px;transform:translateX(-50%);font-size:11px;color:var(--mut);white-space:nowrap;opacity:0;transition:opacity .3s}
-.avatar:hover .hint{opacity:1}
-.avatar::after{content:"";position:absolute;inset:-6px;border-radius:50%;border:1px dashed var(--line2);animation:spin 40s linear infinite}
-@keyframes spin{to{transform:rotate(360deg)}}
-.open{display:inline-flex;align-items:center;gap:8px;font-size:12.5px;color:var(--txt);border:1px solid var(--line2);border-radius:99px;padding:4px 12px;margin-bottom:14px}
-.open i{width:7px;height:7px;border-radius:50%;background:#bdbdc4;box-shadow:0 0 0 0 rgba(200,200,210,.5);animation:pulse 2.2s infinite}
-@keyframes pulse{70%{box-shadow:0 0 0 8px rgba(200,200,210,0)}100%{box-shadow:0 0 0 0 rgba(200,200,210,0)}}
-h1{font-size:clamp(34px,6vw,50px);font-weight:800;letter-spacing:-.035em}
-.tag{margin:8px 0 0;color:var(--txt);font-size:16px}
-.tag b{color:var(--ink);font-weight:600}
-.btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
-.btn{display:inline-flex;align-items:center;gap:8px;padding:10px 16px;border-radius:10px;font-size:14.5px;font-weight:600;text-decoration:none;border:1px solid var(--line2);color:var(--ink);background:var(--card2);transition:background .2s,border-color .2s,transform .2s}
-.btn:hover{background:#18181c;border-color:#3a3a42;transform:translateY(-1px)}
-.btn.p{background:var(--ink);color:#0a0a0c;border-color:var(--ink)}
-.btn.p:hover{background:#fff}
-.btn svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
-.intro{margin-top:30px;font-size:17px}
-@media(max-width:560px){.pro{grid-template-columns:1fr}.avatar{width:108px;height:108px}}
-
-/* projects */
-.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
-@media(max-width:600px){.grid{grid-template-columns:1fr}}
-.card{all:unset;box-sizing:border-box;cursor:pointer;display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden;transition:border-color .25s,transform .25s}
-.card:hover,.card:focus-visible{border-color:#3a3a42;transform:translateY(-3px)}
-.card:focus-visible{outline:2px solid #8a8a93;outline-offset:3px}
-.poster{aspect-ratio:16/9;position:relative;overflow:hidden;background:linear-gradient(160deg,#16161a,#060607);border-bottom:1px solid var(--line);display:flex;flex-direction:column;justify-content:flex-end;padding:16px}
-.poster svg.art{position:absolute;inset:0;width:100%;height:100%}
-.poster .pk{position:relative;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--mut)}
-.poster .pt{position:relative;font-size:21px;font-weight:800;color:var(--ink);letter-spacing:-.02em;line-height:1.15;max-width:85%}
-.card .meta{padding:14px 16px 16px}
-.card h3{font-size:16px;font-weight:600}
-.card p{margin:6px 0 0;font-size:14px;color:var(--mut)}
-.card .go{margin-top:10px;font-size:13px;color:var(--txt);display:inline-flex;gap:6px;align-items:center}
-.card:hover .go span{transform:translateX(3px)}
-.go span{transition:transform .2s}
-.label{display:inline-block;font-size:11px;color:var(--txt);border:1px solid var(--line2);border-radius:6px;padding:1px 7px;margin-right:6px}
-.note{font-size:13px;color:var(--mut);margin:16px 0 0}
-
-/* featured */
-.feat{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:24px}
-.feat h3{font-size:22px;font-weight:700;letter-spacing:-.02em}
-.feat .sub{margin:6px 0 0;color:var(--mut);font-size:14px}
-.stages{list-style:none;padding:0;margin:20px 0 0;display:grid;gap:10px}
-.stages li{display:flex;justify-content:space-between;gap:12px;align-items:center;padding:12px 14px;border:1px solid var(--line);border-radius:10px;background:var(--card2);font-size:15px;color:var(--ink)}
-.stages small{color:var(--mut);font-size:12px;white-space:nowrap}
-.chart{margin-top:22px}
-.chart .row{display:grid;grid-template-columns:78px 1fr 64px;gap:12px;align-items:center;margin:8px 0;font-size:13.5px}
-.chart .track{height:14px;border-radius:7px;background:#141418;overflow:hidden}
-.chart .fill{height:100%;border-radius:7px;background:linear-gradient(90deg,#55555d,#9a9aa3);width:0;transition:width 1.4s cubic-bezier(.2,.8,.2,1)}
-.chart .fill.after{background:linear-gradient(90deg,#9a9aa3,#e4e4e8)}
-.chart b{color:var(--ink);text-align:right}
-
-/* workflow loop */
-.loop{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;position:relative}
-@media(max-width:700px){.loop{grid-template-columns:1fr 1fr}}
-.step{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;transition:border-color .3s,background .3s}
-.step.on{border-color:#4a4a52;background:#121216}
-.step svg{width:22px;height:22px;fill:none;stroke:#c9c9cf;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
-.step h4{font-size:15px;margin:10px 0 4px}
-.step p{margin:0;font-size:13px;color:var(--mut)}
-
-/* impact */
-.cases{display:grid;grid-template-columns:1fr 1fr;gap:14px}
-@media(max-width:600px){.cases{grid-template-columns:1fr}}
-.case{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px}
-.case .k{font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--mut)}
-.case h4{font-size:17px;margin:8px 0 6px}
-.case p{margin:0;font-size:14px}
-.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-bottom:18px}
-@media(max-width:600px){.stats{grid-template-columns:1fr 1fr}}
-.stat{border:1px solid var(--line);border-radius:12px;padding:14px;background:var(--card)}
-.stat strong{display:block;font-size:24px;color:var(--ink);font-weight:800;letter-spacing:-.02em}
-.stat span{font-size:12.5px;color:var(--mut)}
-
-/* experience */
-.job{display:grid;grid-template-columns:52px 1fr;gap:16px;padding:18px 0;border-bottom:1px solid var(--line)}
-.job:last-child{border-bottom:0}
-.logo-box{width:52px;height:52px;border-radius:12px;border:1px solid var(--line2);background:var(--card2);display:grid;place-items:center;font-weight:800;color:var(--ink);font-size:15px}
-.job h3{font-size:17px}
-.job .at{color:var(--txt);font-size:14.5px;margin-top:2px}
-.job .when{color:var(--mut);font-size:13px}
-.job ul{margin:10px 0 0;padding-left:18px;font-size:14.5px}
-.job li{margin:5px 0}
-.job li b{color:var(--ink);font-weight:600}
-details.more summary{cursor:pointer;color:var(--txt);font-size:13.5px;margin-top:8px;list-style:none}
-details.more summary::-webkit-details-marker{display:none}
-details.more summary::before{content:"+ ";color:var(--mut)}
-details.more[open] summary::before{content:"– "}
-
-/* skills */
-.sk{display:grid;gap:16px}
-.sk h4{font-size:13px;color:var(--txt);font-weight:600;margin-bottom:8px}
-.chips{display:flex;flex-wrap:wrap;gap:7px}
-.chips span{font-size:13px;border:1px solid var(--line2);border-radius:99px;padding:4px 11px;color:var(--txt);background:var(--card)}
-
-/* education */
-.edu{display:grid;grid-template-columns:1fr 1fr;gap:16px}
-@media(max-width:600px){.edu{grid-template-columns:1fr}}
-.beyond{list-style:none;padding:0;margin:0;display:grid;gap:8px;font-size:14px}
-.beyond b{color:var(--ink);font-weight:600;display:inline-block;min-width:92px}
-
-/* contact */
-.contact h3{font-size:26px;font-weight:800;letter-spacing:-.02em}
-footer{border-top:1px solid var(--line);padding:22px 0 40px;font-size:13px;color:var(--soft)}
-footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
-
-/* dialogs */
-dialog{border:1px solid var(--line2);background:#09090b;color:var(--txt);border-radius:18px;padding:0;width:min(760px,calc(100% - 24px));max-height:calc(100dvh - 40px)}
-dialog::backdrop{background:rgba(0,0,0,.78);backdrop-filter:blur(4px)}
-dialog[open]{animation:pop .3s cubic-bezier(.2,.8,.2,1)}
-@keyframes pop{from{opacity:0;transform:translateY(14px) scale(.985)}}
-.dh{position:sticky;top:0;background:#09090b;border-bottom:1px solid var(--line);padding:16px 22px;display:flex;justify-content:space-between;align-items:center;gap:12px;z-index:1}
-.dh span{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--mut)}
-.x{all:unset;cursor:pointer;width:34px;height:34px;border-radius:9px;border:1px solid var(--line2);display:grid;place-items:center;color:var(--ink);flex:none}
-.x:hover{background:#17171b}
-.x:focus-visible{outline:2px solid #8a8a93}
-.db{padding:22px 22px 30px}
-.db h3{font-size:clamp(22px,4vw,28px);font-weight:800;letter-spacing:-.025em}
-.db .frame{margin:10px 0 0;font-size:13.5px;color:var(--mut);border-left:2px solid var(--line2);padding-left:12px}
-.db h4{font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--txt);margin:26px 0 10px}
-.db p{margin:0 0 10px;font-size:15px}
-.db ul,.db ol{margin:0;padding-left:20px;font-size:15px}
-.db li{margin:6px 0}
-.db li b{color:var(--ink);font-weight:600}
-.facts{display:grid;grid-template-columns:1fr 1fr;gap:10px}
-@media(max-width:560px){.facts{grid-template-columns:1fr}}
-.fact{border:1px solid var(--line);border-radius:10px;padding:10px 12px;background:var(--card);font-size:14px}
-.fact small{display:block;color:var(--mut);font-size:11.5px;letter-spacing:.06em;text-transform:uppercase}
-.fact span{color:var(--ink)}
-.flow{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:4px 0}
-.flow span{font-size:13px;border:1px solid var(--line2);border-radius:8px;padding:6px 10px;background:var(--card);color:var(--ink)}
-.flow span.slow{border-style:dashed;border-color:#6a6a73;color:#fff;position:relative}
-.flow span.slow::after{content:"slows here";position:absolute;left:50%;top:100%;transform:translateX(-50%);font-size:10px;color:var(--mut);white-space:nowrap;margin-top:2px}
-.flow i{color:var(--soft);font-style:normal}
-.flow.gap{row-gap:22px}
-.plan{counter-reset:p;list-style:none;padding:0}
-.plan li{counter-increment:p;padding:10px 12px 10px 44px;position:relative;border:1px solid var(--line);border-radius:10px;margin:8px 0;background:var(--card)}
-.plan li::before{content:counter(p);position:absolute;left:12px;top:10px;width:22px;height:22px;border-radius:50%;border:1px solid var(--line2);display:grid;place-items:center;font-size:12px;color:var(--ink)}
-.src{font-size:13px;color:var(--mut)}
-.src a{color:var(--txt)}
-
-
-/* ===== motion layer ===== */
-#prog{position:fixed;top:0;left:0;height:2px;width:0;background:linear-gradient(90deg,#55555d,#e4e4e8);z-index:40}
-.bgfx{position:fixed;inset:0;z-index:-1;pointer-events:none;overflow:hidden}
-.bgfx::before{content:"";position:absolute;inset:-20%;background-image:radial-gradient(rgba(255,255,255,.07) 1px,transparent 1.2px);background-size:26px 26px;-webkit-mask-image:radial-gradient(ellipse at 50% 20%,#000 0,transparent 65%);mask-image:radial-gradient(ellipse at 50% 20%,#000 0,transparent 65%);animation:gridmove 30s linear infinite}
-@keyframes gridmove{to{transform:translate(26px,26px)}}
-.orb{position:absolute;width:520px;height:520px;border-radius:50%;filter:blur(70px);opacity:.22;background:radial-gradient(circle,#6c6c76,transparent 65%)}
-.orb.a{top:-140px;left:-120px;animation:orbA 22s ease-in-out infinite alternate}
-.orb.b{top:40%;right:-200px;opacity:.14;animation:orbB 28s ease-in-out infinite alternate}
-@keyframes orbA{to{transform:translate(260px,160px) scale(1.15)}}
-@keyframes orbB{to{transform:translate(-220px,-120px) scale(.9)}}
-.glow{position:fixed;width:340px;height:340px;border-radius:50%;pointer-events:none;z-index:-1;background:radial-gradient(circle,rgba(220,220,230,.08),transparent 60%);transform:translate(-50%,-50%);left:-400px;top:-400px;transition:opacity .3s}
-@media (pointer:coarse){.glow{display:none}}
-
-.typed{color:var(--ink);font-weight:600}
-.cur{display:inline-block;width:2px;height:1.05em;background:#cfcfd5;margin-left:3px;vertical-align:-2px;animation:blinkc 1s steps(1) infinite}
-@keyframes blinkc{50%{opacity:0}}
-
-.pipe{margin-top:28px;border:1px solid var(--line);border-radius:16px;background:rgba(11,11,13,.8);padding:16px 16px 14px;position:relative;overflow:hidden}
-.pipe::after{content:"";position:absolute;inset:0;background:linear-gradient(110deg,transparent 30%,rgba(255,255,255,.045) 50%,transparent 70%);transform:translateX(-100%);animation:sheen 5s ease-in-out infinite}
-@keyframes sheen{60%,100%{transform:translateX(100%)}}
-.pipe-h{display:flex;justify-content:space-between;align-items:center;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--mut);margin-bottom:14px}
-.pipe-h b{color:var(--ink);font-variant-numeric:tabular-nums;letter-spacing:.04em}
-.nodes{display:grid;grid-template-columns:repeat(6,1fr);gap:8px;position:relative}
-.nodes::before{content:"";position:absolute;left:8%;right:8%;top:17px;height:2px;background:repeating-linear-gradient(90deg,#2c2c33 0 8px,transparent 8px 14px);animation:flowline 1.2s linear infinite}
-@keyframes flowline{to{background-position:14px 0}}
-.node{position:relative;display:flex;flex-direction:column;align-items:center;gap:8px;text-align:center;font-size:12px;color:var(--mut);transition:color .3s}
-.node i{width:36px;height:36px;border-radius:50%;border:1px solid var(--line2);background:#0d0d10;display:grid;place-items:center;transition:all .35s;position:relative;z-index:1}
-.node i svg{width:16px;height:16px;fill:none;stroke:#8a8a93;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;transition:stroke .3s}
-.node.on{color:var(--ink)}
-.node.on i{border-color:#bdbdc4;background:#1a1a1f;box-shadow:0 0 0 6px rgba(200,200,210,.08),0 0 22px rgba(220,220,230,.25);transform:scale(1.1)}
-.node.on i svg{stroke:#fff}
-.node.done i{border-color:#55555d}
-.node.done i svg{stroke:#c9c9cf}
-.pbar{margin-top:14px;height:3px;border-radius:3px;background:#141418;overflow:hidden}
-.pbar span{display:block;height:100%;width:0;background:linear-gradient(90deg,#55555d,#e4e4e8);transition:width .55s ease}
-.pmeta{display:flex;justify-content:space-between;margin-top:10px;font-size:12.5px;color:var(--mut)}
-.pmeta b{color:var(--ink)}
-@media(max-width:600px){.nodes{grid-template-columns:repeat(3,1fr);row-gap:16px}.nodes::before{display:none}}
-
-.ticker{border-top:1px solid var(--line);border-bottom:1px solid var(--line);overflow:hidden;white-space:nowrap;padding:12px 0;-webkit-mask-image:linear-gradient(90deg,transparent,#000 10%,#000 90%,transparent);mask-image:linear-gradient(90deg,transparent,#000 10%,#000 90%,transparent)}
-.ticker .run{display:inline-flex;gap:34px;padding-right:34px;animation:marq 38s linear infinite;font-size:14px;color:var(--mut)}
-.ticker .run span::before{content:"✦";margin-right:34px;color:#3a3a42}
-@keyframes marq{to{transform:translateX(-100%)}}
-.ticker:hover .run{animation-play-state:paused}
-
-h2.rv::after{content:"";display:block;height:1px;width:0;margin-top:10px;background:linear-gradient(90deg,#6e6e77,transparent);transition:width 1.1s .25s ease}
-h2.rv.in::after{width:140px}
-
-.card{transform-style:preserve-3d;will-change:transform}
-.card .poster svg.art{transition:transform .6s ease}
-.card:hover .poster svg.art{transform:scale(1.06)}
-.poster svg.art *{transform-box:fill-box;transform-origin:center}
-.poster svg.art path[fill="none"]{stroke-dasharray:7 6;animation:dash 2.4s linear infinite}
-@keyframes dash{to{stroke-dashoffset:-26}}
-.poster svg.art circle[r="4"]{animation:blinkdot 2s ease-in-out infinite}
-.poster svg.art circle[r="4"]:nth-of-type(2){animation-delay:1s}
-@keyframes blinkdot{50%{opacity:.25;transform:scale(1.6)}}
-.poster svg.art g rect{animation:bob 2.8s ease-in-out infinite alternate}
-.poster svg.art g rect:nth-child(2){animation-delay:.45s}
-.poster svg.art g rect:nth-child(3){animation-delay:.9s}
-.poster svg.art g rect:nth-child(4){animation-delay:1.35s}
-@keyframes bob{to{transform:translateY(-5px)}}
-.poster svg.art path[stroke-dasharray]{animation:film 1.4s linear infinite}
-@keyframes film{to{stroke-dashoffset:-20}}
-.poster::before{content:"";position:absolute;inset:0;background:radial-gradient(circle at var(--mx,70%) var(--my,30%),rgba(255,255,255,.07),transparent 45%);opacity:0;transition:opacity .3s;pointer-events:none}
-.card:hover .poster::before{opacity:1}
-
-.flow span{transition:border-color .3s,background .3s,box-shadow .3s,color .3s}
-.flow span.lit{border-color:#bdbdc4;background:#18181d;box-shadow:0 0 16px rgba(220,220,230,.14)}
-.stat{transition:transform .3s,border-color .3s}
-.stat:hover{transform:translateY(-3px);border-color:#3a3a42}
-.case{transition:transform .3s,border-color .3s}
-.case:hover{transform:translateY(-3px);border-color:#3a3a42}
-.chips span{transition:border-color .2s,color .2s,transform .2s}
-.chips span:hover{border-color:#5a5a62;color:var(--ink);transform:translateY(-2px)}
-.logo-box{transition:transform .4s}
-.job:hover .logo-box{transform:rotate(-6deg) scale(1.06)}
-.btn.p{position:relative;overflow:hidden}
-.btn.p::after{content:"";position:absolute;inset:0;background:linear-gradient(110deg,transparent 35%,rgba(0,0,0,.12) 50%,transparent 65%);transform:translateX(-100%);animation:sheen 4s ease-in-out infinite}
-
-
-.brief{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:16px}
-@media(max-width:560px){.brief{grid-template-columns:1fr}}
-.brief div{border:1px solid var(--line2);border-radius:12px;padding:12px 14px;background:linear-gradient(160deg,#121216,#0a0a0c);font-size:14px}
-.brief small{display:block;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--mut);margin-bottom:4px}
-.brief span{color:var(--ink)}
-
-/* ===== warm sand accent ===== */
-:root{--sand:#c9a97f;--sand2:#e2cba8;--sandbg:rgba(201,169,127,.12)}
-.logo span{color:var(--sand)}
-.open{border-color:rgba(201,169,127,.35)}
-.open i{background:var(--sand);box-shadow:0 0 0 0 rgba(201,169,127,.5);animation-name:pulseS}
-@keyframes pulseS{70%{box-shadow:0 0 0 8px rgba(201,169,127,0)}100%{box-shadow:0 0 0 0 rgba(201,169,127,0)}}
-.typed{color:var(--sand2)}
-.cur{background:var(--sand)}
-.btn.p{background:var(--sand);border-color:var(--sand);color:#17120c}
-.btn.p:hover{background:var(--sand2);border-color:var(--sand2)}
-nav .links a:hover,.src a:hover{color:var(--sand2)}
-#prog{background:linear-gradient(90deg,#8a7558,var(--sand2))}
-.pbar span{background:linear-gradient(90deg,#8a7558,var(--sand2))}
-.pmeta b,.pipe-h b{color:var(--sand2)}
-.node.on i{border-color:var(--sand);box-shadow:0 0 0 6px rgba(201,169,127,.1),0 0 22px rgba(201,169,127,.3)}
-.node.on i svg{stroke:var(--sand2)}
-h2.rv::after{background:linear-gradient(90deg,var(--sand),transparent)}
-.stat strong{color:var(--sand2)}
-.chart .fill.after{background:linear-gradient(90deg,#8a7558,var(--sand2))}
-.chart .row:last-child b{color:var(--sand2)}
-.card .go{color:var(--sand)}
-.card:hover,.card:focus-visible{border-color:rgba(201,169,127,.45)}
-.flow span.lit{border-color:var(--sand);box-shadow:0 0 16px rgba(201,169,127,.18)}
-.flow span.slow::after{color:var(--sand)}
-.plan li::before{border-color:rgba(201,169,127,.5);color:var(--sand2)}
-.brief small{color:var(--sand)}
-.step.on{border-color:rgba(201,169,127,.5)}
-.step.on svg{stroke:var(--sand2)}
-.ticker .run span::before{color:var(--sand)}
-.avatar::after{border-color:rgba(201,169,127,.45)}
-.chips span:hover{border-color:var(--sand);color:var(--sand2)}
-.case .k{color:var(--sand)}
-.poster .pk{color:#a58c6a}
-.glow{background:radial-gradient(circle,rgba(201,169,127,.09),transparent 60%)}
-dialog.cv{width:min(900px,calc(100% - 16px));height:calc(100dvh - 40px)}
-dialog.cv[open]{display:flex;flex-direction:column}
-.cvb{padding:0!important;flex:1}
-.cvb{overflow:auto;background:#e9e9ec;border-radius:0 0 18px 18px}
-.cvb img{display:block;width:100%;max-width:820px;height:auto;margin:0 auto;background:#fff}
-
-/* company colour on each case study symbol */
-.card .poster{border-top:2px solid var(--bc,transparent);background:radial-gradient(circle at 82% 28%,color-mix(in srgb,var(--bc,#000) 20%,transparent),transparent 55%),linear-gradient(160deg,#16161a,#060607)}
-.card .poster .pk{color:var(--bc,#a58c6a)}
-.card .poster svg.art g[stroke]{stroke:var(--bc);stroke-opacity:.75}
-.card .poster svg.art path[fill="none"],.card .poster svg.art path[stroke-dasharray]{stroke:var(--bc);stroke-opacity:.8}
-.card .poster svg.art circle[r="4"]{fill:var(--bc2,var(--bc))}
-.card .poster svg.art circle[fill="none"]{stroke:var(--bc);stroke-opacity:.6}
-.card .poster svg.art text:nth-of-type(2){fill:var(--bc)}
-.card .poster svg.art text:only-of-type{fill:var(--bc)}
-.card .poster svg.art rect[stroke="#3a3a42"]{stroke:var(--bc)}
-.card:hover,.card:focus-visible{border-color:color-mix(in srgb,var(--bc,#c9a97f) 55%,transparent)}
-/* company colour inside each case study */
-.card .go{color:var(--bc,var(--sand))}
-:is(dialog,.feat) .brief small{color:var(--bc,var(--sand))}
-dialog .dh span{color:var(--bc,var(--mut))}
-dialog .plan li::before{border-color:color-mix(in srgb,var(--bc,#c9a97f) 55%,transparent);color:var(--bc,var(--sand2))}
-dialog .flow span.lit{border-color:var(--bc,var(--sand));box-shadow:0 0 16px color-mix(in srgb,var(--bc,#c9a97f) 22%,transparent)}
-dialog .flow span.slow::after{color:var(--bc,var(--sand))}
-dialog .src a:hover{color:var(--bc,var(--sand2))}
-:is(dialog,.feat) .chart .fill.after{background:linear-gradient(90deg,color-mix(in srgb,var(--bc,#c9a97f) 50%,#000),var(--bc,var(--sand2)))}
-:is(dialog,.feat) .chart .row:last-child b{color:var(--bc,var(--sand2))}
-.feat .btn.p{background:var(--bc);border-color:var(--bc)}
-.feat .btn.p:hover{background:color-mix(in srgb,var(--bc) 80%,#fff);border-color:color-mix(in srgb,var(--bc) 80%,#fff)}
-/* reveal */
-.rv{opacity:0;transform:translateY(16px);transition:opacity .7s ease,transform .7s ease}
-.rv.in{opacity:1;transform:none}
-@media (prefers-reduced-motion:reduce){
-  .bgfx,.glow{display:none}
-  .ticker .run{animation:none}
-  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
-  .rv{opacity:1;transform:none}
-}
-</style>
-</head>
-<body>
-<div id="prog" aria-hidden="true"></div>
-<div class="bgfx" aria-hidden="true"><div class="orb a"></div><div class="orb b"></div></div>
-<div class="glow" aria-hidden="true"></div>
-
-<nav>
-  <div class="wrap">
-    <a class="logo" href="#top">JPS<span>.</span></a>
-    <div class="links">
-      <a href="#projects" class="k">Case studies</a>
-      <a href="#featured">Case study</a>
-      <a href="#experience">Experience</a>
-      <a href="#education">Education</a>
-      <a href="#contact" class="k">Contact</a>
-    </div>
-  </div>
-</nav>
-
-<!-- PROFILE -->
-<header class="profile" id="top">
-  <div class="wrap">
-    <div class="pro">
-      <button class="avatar" id="avatar" type="button" aria-label="Animated drawing of Jayshvi. Tap to see her photo">
-        <svg class="toon" viewBox="0 0 200 200" aria-hidden="true">
-          <defs>
-            <clipPath id="ac"><circle cx="100" cy="100" r="100"/></clipPath>
-            <clipPath id="eL"><ellipse cx="85" cy="92" rx="8.2" ry="5"/></clipPath>
-            <clipPath id="eR"><ellipse cx="115" cy="92" rx="8.2" ry="5"/></clipPath>
-            <radialGradient id="sk" cx=".45" cy=".4" r=".7"><stop offset="0" stop-color="#d39a74"/><stop offset="1" stop-color="#b47b58"/></radialGradient>
-            <linearGradient id="hr" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a1d18"/><stop offset="1" stop-color="#140d0b"/></linearGradient>
-          </defs>
-          <g clip-path="url(#ac)">
-            <rect width="200" height="200" fill="#2b2b31"/>
-            <g class="head">
-              <path d="M52 92c0-38 21-62 48-62s48 24 48 62c0 34 6 58 10 86H42c4-28 10-52 10-86z" fill="url(#hr)"/>
-              <path d="M88 126h24v28l-12 12-12-12z" fill="#b07656"/>
-              <path d="M30 200c4-34 26-50 54-56l16 14 16-14c28 6 50 22 54 56z" fill="#a9bfdc"/>
-              <path d="M84 144l16 18-10 10-14-22zM116 144l-16 18 10 10 14-22z" fill="#c3d3e8"/>
-              <path d="M100 162v38" stroke="#8ea6c6" stroke-width="1.5"/>
-              <circle cx="100" cy="176" r="1.8" fill="#8ea6c6"/>
-              <ellipse cx="100" cy="94" rx="33" ry="41" fill="url(#sk)"/>
-              <ellipse cx="80" cy="110" rx="7" ry="4" fill="#d0806e" opacity=".35"/>
-              <ellipse cx="120" cy="110" rx="7" ry="4" fill="#d0806e" opacity=".35"/>
-              <path d="M100 38c-18 0-34 12-38 40-2 14-1 32 2 46 4-20 6-40 14-56 6-12 14-22 22-28z" fill="url(#hr)"/>
-              <path d="M100 38c18 0 34 12 38 40 2 14 1 32-2 46-4-20-6-40-14-56-6-12-14-22-22-28z" fill="url(#hr)"/>
-              <path d="M100 47C84 48 68 58 64 86C70 68 84 60 99 58Z" fill="#20160f"/><path d="M100 47C116 48 132 58 136 86C130 68 116 60 101 58Z" fill="#20160f"/><path d="M99.5 47v11" stroke="#3a2a22" stroke-width="1"/>
-              <path class="brow" d="M76 80q9-5 18-1" fill="none" stroke="#24170f" stroke-width="2.8" stroke-linecap="round"/>
-              <path class="brow" d="M106 79q9-4 18 1" fill="none" stroke="#24170f" stroke-width="2.8" stroke-linecap="round"/>
-              <g class="eye" id="eyeL">
-                <ellipse cx="85" cy="92" rx="8.2" ry="5" fill="#f4ede7"/>
-                <g clip-path="url(#eL)"><g class="iris"><circle cx="85" cy="92" r="4" fill="#4a2c1b"/><circle cx="85" cy="92" r="2" fill="#130b07"/><circle cx="86.4" cy="90.6" r=".9" fill="#fff"/></g></g>
-                <path d="M76.8 92q8.2-6.4 16.4 0" fill="none" stroke="#1d130d" stroke-width="1.6" stroke-linecap="round"/>
-              </g>
-              <g class="eye" id="eyeR">
-                <ellipse cx="115" cy="92" rx="8.2" ry="5" fill="#f4ede7"/>
-                <g clip-path="url(#eR)"><g class="iris"><circle cx="115" cy="92" r="4" fill="#4a2c1b"/><circle cx="115" cy="92" r="2" fill="#130b07"/><circle cx="116.4" cy="90.6" r=".9" fill="#fff"/></g></g>
-                <path d="M106.8 92q8.2-6.4 16.4 0" fill="none" stroke="#1d130d" stroke-width="1.6" stroke-linecap="round"/>
-              </g>
-              <path d="M100 96q-2 9-5 12q3 2 7 1" fill="none" stroke="#97603f" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
-              <path class="mouth" d="M90 118q10 6 20 0q-10 3-20 0z" fill="#a85f55"/>
-            </g>
-          </g>
-        </svg>
-        <img class="photo" src="profile.jpg" alt="" width="240" height="240">
-      </button>
-      <div>
-        <span class="open"><i></i>Open to product and AI operations roles</span>
-        <h1>Jayshvi Priya Sahu</h1>
-        <p class="tag"><span class="typed" id="typed">AI Product Operations</span><span class="cur" aria-hidden="true"></span><br>I like figuring out why things break, and fixing them · ex Kookar AI</p>
-        <div class="btns">
-          <a class="btn p" href="resume.pdf" data-open="d-resume" aria-haspopup="dialog"><svg viewBox="0 0 24 24"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6M8 13h8M8 17h5"/></svg>Resume</a>
-          <a class="btn" href="https://www.linkedin.com/in/jayshvi-p-802176303" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 10v7M8 7v.01M12 17v-4a2 2 0 0 1 4 0v4M12 10v7"/></svg>LinkedIn</a>
-          <a class="btn" href="mailto:jayshvipriya1109@gmail.com"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>Email</a>
-        </div>
-      </div>
-    </div>
-    <p class="intro rv">Hi, I'm Jayshvi. I love starting with the person on the other end: what's frustrating them, and why. Then I map how things really work, make a call and check whether it helped. At Kookar AI, that meant sitting with the order workflow until I understood every step, checking AI-made carts before they went out, and working with the founders, product and engineering on fixes that took an average order from 45 minutes to under 10. Working at a startup and in my family's business has also taught me to handle more than one role at a time.</p>
-
-    <div class="pipe rv" aria-label="Animated diagram of the AI grocery order workflow I ran at Kookar AI: AI cart, human review, order placed, delivery check, invoice, reconciled">
-      <div class="pipe-h"><span>Order workflow · Kookar AI</span><b id="ord">Order #0001</b></div>
-      <div class="nodes" id="nodes">
-        <div class="node"><i><svg viewBox="0 0 24 24"><path d="M4 5h2l2 10h10l2-7H7"/><circle cx="9" cy="19" r="1.4"/><circle cx="17" cy="19" r="1.4"/></svg></i>AI builds cart</div>
-        <div class="node"><i><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="3.5"/><path d="M5 20c1.2-3.6 4-5 7-5s5.8 1.4 7 5"/></svg></i>Human review</div>
-        <div class="node"><i><svg viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="m8 12 3 3 5-6"/></svg></i>Order placed</div>
-        <div class="node"><i><svg viewBox="0 0 24 24"><path d="M3 7h11v9H3zM14 10h4l3 3v3h-7"/><circle cx="7" cy="18" r="1.5"/><circle cx="17" cy="18" r="1.5"/></svg></i>Delivery check</div>
-        <div class="node"><i><svg viewBox="0 0 24 24"><path d="M7 3h10v18l-2.5-1.5L12 21l-2.5-1.5L7 21z"/><path d="M10 8h4M10 12h4"/></svg></i>Invoice</div>
-        <div class="node"><i><svg viewBox="0 0 24 24"><path d="M20 12a8 8 0 1 1-2.3-5.7"/><path d="M20 4v4h-4"/></svg></i>Reconciled</div>
-      </div>
-      <div class="pbar"><span id="pfill"></span></div>
-      <div class="pmeta"><span>Before: <b>45 min</b> per order</span><span>After the new workflow: <b>&lt;10 min</b></span></div>
-    </div>
-  </div>
-</header>
-
-<div class="ticker" aria-hidden="true"><div class="run"><span>Human-in-the-loop AI</span><span>Workflow mapping</span><span>Blinkit</span><span>Zepto</span><span>BigBasket</span><span>Swiggy Instamart</span><span>SOPs</span><span>Root cause analysis</span><span>Product requirements</span><span>Reconciliation</span><span>Ops teardowns</span></div><div class="run"><span>Human-in-the-loop AI</span><span>Workflow mapping</span><span>Blinkit</span><span>Zepto</span><span>BigBasket</span><span>Swiggy Instamart</span><span>SOPs</span><span>Root cause analysis</span><span>Product requirements</span><span>Reconciliation</span><span>Ops teardowns</span></div></div>
-
-<!-- PROJECTS -->
-<section id="projects">
-  <div class="wrap">
-    <h2 class="rv">Product case studies</h2>
-    <div class="grid">
-
-      <button class="card rv" data-open="d-kookar" aria-haspopup="dialog" style="--bc:#7fb07a">
-        <div class="poster">
-          <svg class="art" viewBox="0 0 320 180" aria-hidden="true"><g fill="none" stroke="#2e2e35" stroke-width="2"><path d="M20 40H230q30 0 30 30v10"/><path d="M260 80q0 30-30 30H60q-30 0-30 30"/></g><rect x="214" y="22" width="86" height="34" rx="8" fill="#141418" stroke="#3a3a42"/><text x="257" y="44" text-anchor="middle" fill="#cfcfd5" font-size="14" font-weight="700" font-family="Inter">45 → 10</text></svg>
-          <span class="pk">Case study · Kookar AI</span>
-          <span class="pt">45 minutes to under 10 per order</span>
-        </div>
-        <div class="meta"><h3>Redesigning an AI grocery order workflow</h3><p>What was going wrong, what we changed, and how much faster it got.</p><span class="go">Read case study <span>→</span></span></div>
-      </button>
-
-      <button class="card rv" data-open="d-myntra" aria-haspopup="dialog" style="--bc:#ff3f6c;--bc2:#ff905a">
-        <div class="poster">
-          <svg class="art" viewBox="0 0 320 180" aria-hidden="true"><g fill="#141418" stroke="#3a3a42"><rect x="208" y="24" width="28" height="34" rx="6"/><rect x="242" y="24" width="28" height="34" rx="6"/><rect x="276" y="24" width="28" height="34" rx="6"/></g><text x="222" y="46" text-anchor="middle" fill="#6e6e77" font-size="13" font-weight="700" font-family="Inter">S</text><text x="256" y="46" text-anchor="middle" fill="#e2cba8" font-size="13" font-weight="700" font-family="Inter">M</text><text x="290" y="46" text-anchor="middle" fill="#6e6e77" font-size="13" font-weight="700" font-family="Inter">L</text><path d="M210 74h94" fill="none" stroke="#2e2e35" stroke-width="2"/><circle cx="256" cy="74" r="4" fill="#c9a97f"/></svg>
-          <span class="pk">Product case study · Myntra</span>
-          <span class="pt">Getting the size right the first time</span>
-        </div>
-        <div class="meta"><h3>Fewer size returns on Myntra</h3><p>Why clothes that don't fit keep coming back, and what I'd try first.</p><span class="go">Read case study <span>→</span></span></div>
-      </button>
-
-      <button class="card rv" data-open="d-innovist" aria-haspopup="dialog" style="--bc:#ffdd21">
-        <div class="poster">
-          <svg class="art" viewBox="0 0 320 180" aria-hidden="true"><g fill="#15151a" stroke="#34343c"><rect x="218" y="26" width="26" height="54" rx="6"/><rect x="250" y="16" width="26" height="64" rx="6"/><rect x="282" y="34" width="26" height="46" rx="6"/></g><circle cx="263" cy="30" r="4" fill="#9a9aa3"/></svg>
-          <span class="pk">Product case study · Innovist</span>
-          <span class="pt">Four brands, one supply chain</span>
-        </div>
-        <div class="meta"><h3>How a personal care order moves at Innovist</h3><p>What happens when a favourite product sells faster than it's made.</p><span class="go">Read case study <span>→</span></span></div>
-      </button>
-
-      <button class="card rv" data-open="d-xportel" aria-haspopup="dialog" style="--bc:#4f8fd6">
-        <div class="poster">
-          <svg class="art" viewBox="0 0 320 180" aria-hidden="true"><circle cx="262" cy="56" r="40" fill="none" stroke="#2e2e35" stroke-width="2"/><path d="M222 56h80M262 16v80M232 32q30 18 60 0M232 80q30-18 60 0" fill="none" stroke="#2e2e35" stroke-width="1.5"/><circle cx="240" cy="44" r="4" fill="#9a9aa3"/><circle cx="288" cy="70" r="4" fill="#cfcfd5"/></svg>
-          <span class="pk">Product case study · Xportel</span>
-          <span class="pt">The gap between customs and last mile</span>
-        </div>
-        <div class="meta"><h3>Where an SME's export shipment gets stuck</h3><p>Following one parcel abroad, and the handoffs where it waits.</p><span class="go">Read case study <span>→</span></span></div>
-      </button>
-
-      <button class="card rv" data-open="d-avent" aria-haspopup="dialog" style="--bc:#e0874a">
-        <div class="poster">
-          <svg class="art" viewBox="0 0 320 180" aria-hidden="true"><g fill="#141418" stroke="#34343c"><rect x="212" y="18" width="92" height="22" rx="5"/><rect x="212" y="46" width="92" height="22" rx="5"/><rect x="212" y="74" width="92" height="22" rx="5"/></g><path d="M222 29h40M222 57h56M222 85h30" stroke="#5a5a62" stroke-width="3" stroke-linecap="round"/><path d="m282 81 6 6 10-12" fill="none" stroke="#cfcfd5" stroke-width="2.5" stroke-linecap="round"/></svg>
-          <span class="pk">Product case study · Avent</span>
-          <span class="pt">Quote to cash, without wrong prices</span>
-        </div>
-        <div class="meta"><h3>Keeping an AI sales rep's quotes right</h3><p>Where a person should still check what the AI quotes.</p><span class="go">Read case study <span>→</span></span></div>
-      </button>
-
-      <button class="card rv" data-open="d-koyal" aria-haspopup="dialog" style="--bc:#9a7cf0">
-        <div class="poster">
-          <svg class="art" viewBox="0 0 320 180" aria-hidden="true"><g fill="#141418" stroke="#34343c"><rect x="206" y="22" width="30" height="40" rx="4"/><rect x="242" y="22" width="30" height="40" rx="4"/><rect x="278" y="22" width="30" height="40" rx="4"/></g><path d="M206 74h102" stroke="#2e2e35" stroke-width="6" stroke-dasharray="4 6"/><path d="m252 36 12 6-12 6z" fill="#cfcfd5"/></svg>
-          <span class="pk">Product case study · Koyal</span>
-          <span class="pt">Quality review for an AI film studio</span>
-        </div>
-        <div class="meta"><h3>Fewer reshoots in script-to-film AI</h3><p>How to help creators stop reshooting the same scene.</p><span class="go">Read case study <span>→</span></span></div>
-      </button>
-
-      <button class="card rv" data-open="d-sahu" aria-haspopup="dialog" style="--bc:#d01c2a">
-        <div class="poster">
-          <svg class="art" viewBox="0 0 320 180" aria-hidden="true"><rect x="206" y="16" width="100" height="72" rx="8" fill="#101013" stroke="#34343c"/><path d="M206 30h100" stroke="#34343c"/><g fill="#1c1c21"><rect x="214" y="38" width="38" height="20" rx="3"/><rect x="258" y="38" width="40" height="20" rx="3"/><rect x="214" y="62" width="38" height="18" rx="3"/><rect x="258" y="62" width="40" height="18" rx="3"/></g></svg>
-          <span class="pk">Website · Sahu Associates</span>
-          <span class="pt">Brands and products, a tap away</span>
-        </div>
-        <div class="meta"><h3>Website for our construction-materials business</h3><p>Fewer "is this available?" calls for my family's business in Bihar.</p><span class="go">See project <span>→</span></span></div>
-      </button>
-
-    </div>
-    <p class="note rv">A quick note: the five company case studies are my own thinking, built from public information. I didn't work with these companies.</p>
-  </div>
-</section>
-
-<!-- FEATURED CASE STUDY -->
-<section id="featured">
-  <div class="wrap">
-    <h2 class="rv">Featured product case study</h2>
-    <div class="feat rv" style="--bc:#7fb07a">
-      <h3>Cutting order processing from 45 minutes to under 10</h3>
-      <p class="sub">Kookar AI · Product Operations Intern · Apr to Sep 2026</p>
-      <div class="chart" id="mainChart" aria-label="Average order processing time: 45 minutes before, under 10 minutes after">
-        <div class="row"><span>Before</span><div class="track"><div class="fill" data-w="100"></div></div><b>45 min</b></div>
-        <div class="row"><span>After</span><div class="track"><div class="fill after" data-w="22"></div></div><b>&lt;10 min</b></div>
-      </div>
-      <ul class="stages">
-        <li>Problem: each order took about 45 minutes by hand, and that couldn't grow <small>Discovery</small></li>
-        <li>Users: the families ordering groceries, and the team placing their orders <small>Who it's for</small></li>
-        <li>Decision: fix the handoffs, and keep a person checking every AI cart <small>The call</small></li>
-        <li>Result: under 10 minutes per order on average, as a team <small>Metric moved</small></li>
-      </ul>
-      <div class="btns"><button class="btn p" data-open="d-kookar" aria-haspopup="dialog">Read the full case study</button></div>
-    </div>
-  </div>
-</section>
-
-<!-- AI WORKFLOW -->
-<section id="how">
-  <div class="wrap">
-    <h2 class="rv">How I take a product from problem to fix</h2>
-    <p class="lede rv" style="margin-bottom:20px">This is how I worked at Kookar AI, and how I'd work on any product team.</p>
-    <div class="loop" id="loop">
-      <div class="step rv"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg><h4>Observe</h4><p>Watch the real work happen, start to finish, and time each step.</p></div>
-      <div class="step rv"><svg viewBox="0 0 24 24"><circle cx="5" cy="6" r="2"/><circle cx="19" cy="6" r="2"/><circle cx="12" cy="18" r="2"/><path d="M7 6h10M6 8l5 8M18 8l-5 8"/></svg><h4>Map</h4><p>Draw it out and spot where things wait or fall through.</p></div>
-      <div class="step rv"><svg viewBox="0 0 24 24"><path d="M4 7h10M4 12h16M4 17h7"/><path d="m16 15 2 2 4-4"/></svg><h4>Specify</h4><p>Write down what needs to change, clearly enough to build.</p></div>
-      <div class="step rv"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="3.5"/><path d="M5 20c1.2-3.6 4-5 7-5s5.8 1.4 7 5"/></svg><h4>Review</h4><p>Have a person check what the AI makes before a customer sees it.</p></div>
-      <div class="step rv"><svg viewBox="0 0 24 24"><path d="M20 12a8 8 0 1 1-2.3-5.7"/><path d="M20 4v4h-4"/></svg><h4>Improve</h4><p>Find the real cause, write it up, and keep it from coming back.</p></div>
-    </div>
-  </div>
-</section>
-
-<!-- IMPACT -->
-<section id="impact">
-  <div class="wrap">
-    <h2 class="rv">Selected impact</h2>
-    <div class="stats rv">
-      <div class="stat"><strong>&lt;10 min</strong><span>average order processing, down from 45</span></div>
-      <div class="stat"><strong data-n="100" data-s="+">100+</strong><span>active households supported</span></div>
-      <div class="stat"><strong data-n="120" data-s="+">120+</strong><span>daily orders coordinated</span></div>
-      <div class="stat"><strong data-n="10" data-s="+">10+</strong><span>grocery and quick-commerce platforms</span></div>
-    </div>
-    <div class="cases">
-      <div class="case rv"><div class="k">Operations improvement · Kookar AI</div><h4>45 minutes to under 10 per order</h4><p>I mapped how orders were placed by hand, worked with product on a simpler flow, and helped shape what engineering built.</p></div>
-      <div class="case rv"><div class="k">Human-in-the-loop AI · Kookar AI</div><h4>AI carts checked before checkout</h4><p>I checked AI-made grocery carts for 100+ households, so people got what they actually wanted.</p></div>
-      <div class="case rv"><div class="k">Business growth · Sahu Associates</div><h4>10+ brand relationships</h4><p>I look after relationships with 10+ brands for our family's construction-materials business.</p></div>
-      <div class="case rv"><div class="k">Recruitment coordination · Eduvizo</div><h4>Screening to onboarding</h4><p>I helped with hiring, from reading the first applications to welcoming new interns.</p></div>
-    </div>
-    <p class="note">Where these were team efforts, I've said so.</p>
-  </div>
-</section>
-
-<!-- EXPERIENCE -->
-<section id="experience">
-  <div class="wrap">
-    <h2 class="rv">Work experience</h2>
-
-    <article class="job rv">
-      <div class="logo-box" aria-hidden="true">K</div>
-      <div>
-        <h3>Product Operations Intern</h3>
-        <div class="at">Kookar AI · Internship</div>
-        <div class="when">Apr 2026 – Sep 2026</div>
-        <ul>
-          <li><b>Found the bottleneck.</b> I watched grocery ordering, vouchers and finance up close and found that each order took about 45 minutes by hand.</li>
-          <li><b>Helped redesign the workflow.</b> With the product managers, I sketched a simpler flow and helped write what the tech team needed, which brought the average order under 10 minutes.</li>
-          <li><b>Ran human-in-the-loop AI review.</b> Before checkout, I checked every AI-made cart for the right items and sensible suggestions.</li>
-          <li><b>Planned ahead and fixed what broke.</b> I kept Excel sheets of the next day's orders, told engineering exactly where carts were failing, debugged lost carts and handled urgent orders by hand.</li>
-        </ul>
-        <details class="more">
-          <summary>Read more</summary>
-          <ul>
-            <li><b>Mapped the order lifecycle.</b> I drew out every step, from checking the cart and ordering to delivery, invoices and stock checks.</li>
-            <li><b>Voice AI agents.</b> I worked on human-in-the-loop review for our voice AI agents.</li>
-            <li><b>Programs database.</b> I worked on our programs database and helped debug issues across the platform.</li>
-            <li><b>Kept customer data live.</b> I kept each family's preferences, meal plans and schedules up to date in our internal tools.</li>
-            <li><b>Coordinated at scale.</b> I supported 100+ households and 120+ orders a day across 10+ apps like Blinkit, Zepto, BigBasket and Swiggy Instamart, with a fast lane for urgent same-day orders.</li>
-            <li><b>Closed the loop.</b> For 2+ months I ran a regular feedback loop with product and tech, wrote clear SOPs, dug into repeat issues and worked closely with the founders.</li>
-          </ul>
-        </details>
-      </div>
-    </article>
-
-    <article class="job rv">
-      <div class="logo-box" aria-hidden="true">E</div>
-      <div>
-        <h3>HR Intern</h3>
-        <div class="at">Eduvizo · Internship</div>
-        <div class="when">Jun 2025 – Jul 2025</div>
-        <ul>
-          <li>I helped fill 3+ roles, read 50+ applications and set up 15+ interviews.</li>
-          <li>I helped 10+ interns settle in.</li>
-        </ul>
-      </div>
-    </article>
-  </div>
-</section>
-
-<!-- EDUCATION -->
-<section id="education">
-  <div class="wrap">
-    <h2 class="rv">Education</h2>
-    <article class="job rv" style="border:0;padding-top:0">
-      <div class="logo-box" aria-hidden="true">LPU</div>
-      <div>
-        <h3>BBA, Human Resource Management</h3>
-        <div class="at">Lovely Professional University</div>
-        <div class="when">2023 – 2026 · CGPA 7.4 / 10</div>
-        <details class="more">
-          <summary>Read more</summary>
-          <ul class="beyond" style="margin-top:10px">
-            <li><b>Community</b>Community development project with Relearn Foundation</li>
-            <li><b>Organiser</b>Volunteer and organiser for a 24-hour college hackathon</li>
-            <li><b>Lead</b>Led a college advertisement project</li>
-            <li><b>Sport</b>3rd prize, CISCE National Sports &amp; Games, Shot Put (2022)</li>
-            <li><b>Dance</b>Kathak degree, 95%</li>
-            <li><b>Languages</b>English, Hindi</li>
-          </ul>
-        </details>
-      </div>
-    </article>
-  </div>
-</section>
-
-<!-- SKILLS -->
-<section id="skills">
-  <div class="wrap">
-    <h2 class="rv">Skills</h2>
-    <div class="sk" id="sk">
-      <div><h4>Product &amp; management</h4><div class="chips"><span>Product thinking</span><span>Product requirements</span><span>Stakeholder coordination</span><span>Cross-functional coordination</span><span>Workflow improvement</span><span>Team coordination</span><span>Problem-solving</span></div></div>
-      <div><h4>AI &amp; product operations</h4><div class="chips"><span>AI product operations</span><span>Human-in-the-loop review</span><span>AI output validation</span><span>Product requirements</span><span>Business requirements</span><span>Workflow mapping</span><span>Product feedback loops</span><span>Generative AI</span></div></div>
-      <div><h4>Operations &amp; process</h4><div class="chips"><span>Order lifecycle management</span><span>Quick-commerce operations</span><span>Process improvement</span><span>SOP documentation</span><span>Root cause analysis</span><span>Order and invoice verification</span><span>Inventory reconciliation</span><span>Cross-functional collaboration</span></div></div>
-      <div><h4>Business &amp; growth</h4><div class="chips"><span>Business development support</span><span>B2B and B2C coordination</span><span>Client relationships</span><span>Brand promotion</span><span>Customer communication</span><span>Customer onboarding</span></div></div>
-      <div><h4>Tools &amp; working style</h4><div class="chips"><span>MS Excel</span><span>MS Word</span><span>Shopify</span><span>Internal REST APIs</span><span>Analytical thinking</span><span>Problem-solving</span><span>Organisation</span><span>Time management</span></div></div>
-    </div>
-  </div>
-</section>
-
-<!-- CONTACT -->
-<section class="contact" id="contact">
-  <div class="wrap rv">
-    <h3>Let's make something work better, together.</h3>
-    <p class="lede" style="margin-top:8px">I'm looking for product and AI operations roles. If you think I'd be a good fit, I'd love to hear from you.</p>
-    <div class="btns">
-      <a class="btn p" href="mailto:jayshvipriya1109@gmail.com">Email me</a>
-      <a class="btn" href="https://www.linkedin.com/in/jayshvi-p-802176303" target="_blank" rel="noopener">LinkedIn</a>
-      <a class="btn" href="resume.pdf" data-open="d-resume" aria-haspopup="dialog">Resume</a>
-    </div>
-    <p class="note">jayshvipriya1109@gmail.com</p>
-  </div>
-</section>
-
-<footer><div class="wrap"><span>© 2026 Jayshvi Priya Sahu</span><span>Made with a lot of curiosity.</span></div></footer>
-
-<!-- ============ CASE STUDY DIALOGS ============ -->
-
-<dialog id="d-resume" aria-labelledby="t-resume" class="cv">
-  <div class="dh"><span id="t-resume">Resume · Jayshvi Priya Sahu</span><span style="display:flex;gap:8px"><a class="btn p" href="resume.pdf" download="Jayshvi_Priya_Sahu_Resume.pdf" style="padding:7px 12px;font-size:13px">Download PDF</a><button class="x" data-close aria-label="Close">✕</button></span></div>
-  <div class="db cvb"><img src="resume-page.jpg" alt="Resume of Jayshvi Priya Sahu" loading="lazy"></div>
-</dialog>
-
-<dialog id="d-kookar" aria-labelledby="t-kookar" style="--bc:#7fb07a">
-  <div class="dh"><span>Case study · Kookar AI</span><button class="x" data-close aria-label="Close">✕</button></div>
-  <div class="db">
-    <h3 id="t-kookar">Cutting order processing from 45 minutes to under 10</h3>
-    <p class="frame">My work as a Product Operations Intern at Kookar AI, an AI grocery and meal-planning service, from April to September 2026. Outcomes were team-supported.</p>
-    <div class="brief">
-      <div><small>Problem</small><span>Manual ordering took 45 minutes per order and could not scale.</span></div>
-      <div><small>Users</small><span>Households ordering groceries, and the ops team placing their orders.</span></div>
-      <div><small>Decision</small><span>Redesign the pipeline around its handoffs, and keep a human check on AI carts.</span></div>
-      <div><small>Success metric</small><span>Average processing time per order, from 45 minutes to under 10.</span></div>
-    </div>
-
-
-    <h4>The problem</h4>
-    <p>Kookar AI builds grocery carts for households with AI, then places the orders on quick-commerce apps. When I joined, each order was processed by hand and took 45 minutes on average. Orders were scheduled about an hour ahead, and preparing one cart, including checking the products, took 20 to 30 minutes. Sometimes a cart didn't come through, or an order got lost. That couldn't keep up as more households joined.</p>
-
-    <h4>How an order moved</h4>
-    <div class="flow">
-      <span>AI builds cart</span><i>→</i><span>Human reviews cart</span><i>→</i><span>Order placed on 10+ apps</span><i>→</i><span>Delivery check</span><i>→</i><span>Invoice</span><i>→</i><span>Inventory reconciled</span>
-    </div>
-    <p style="margin-top:12px">I watched the live operation end to end, including vouchers and finance, and timed each step. The slow parts sat in the handoffs between steps, where work waited or got checked twice.</p>
-
-    <h4>What I changed</h4>
-    <ol class="plan">
-      <li><b>Planned tomorrow today.</b> I made Excel sheets of the orders planned for the next day, and checked the order list against them.</li>
-      <li><b>Told engineering exactly what broke.</b> I showed the team exactly where carts were failing, so they could fix the cart issues.</li>
-      <li><b>Knew every hour's orders.</b> Once the carts were fixed, we knew exactly how many orders were due each hour.</li>
-      <li><b>Chased lost carts.</b> I debugged carts that went missing, and handled urgent orders by hand.</li>
-      <li><b>Mapped the lifecycle.</b> Charted every step from cart review to reconciliation and marked each gap between handoffs.</li>
-      <li><b>Designed a leaner pipeline.</b> Ideated a streamlined workflow with the product managers and helped write the product and business requirements for engineering.</li>
-      <li><b>Kept a human in the loop.</b> Reviewed AI-generated carts before checkout for item accuracy and recommendation quality.</li>
-      <li><b>Closed the loop.</b> Ran a structured feedback loop with Product and Technology for 2+ months, wrote SOPs and did root cause analysis on repeat issues.</li>
-    </ol>
-
-    <h4>The result</h4>
-    <div class="chart" id="dChart">
-      <div class="row"><span>Before</span><div class="track"><div class="fill" data-w="100"></div></div><b>45 min</b></div>
-      <div class="row"><span>After</span><div class="track"><div class="fill after" data-w="22"></div></div><b>&lt;10 min</b></div>
-    </div>
-    <div class="facts" style="margin-top:14px">
-      <div class="fact"><small>Average per order</small><span>45 min to under 10 min</span></div>
-      <div class="fact"><small>Households supported</small><span>100+ active households</span></div>
-      <div class="fact"><small>Daily orders</small><span>120+ coordinated</span></div>
-      <div class="fact"><small>Platforms</small><span>10+, incl. Blinkit, Zepto, BigBasket, Swiggy Instamart</span></div>
-    </div>
-
-    <h4>What I learned</h4>
-    <p>Speed came from fixing handoffs, not from asking people to work faster. And AI output still needs a clear human checkpoint before it reaches a customer.</p>
-  </div>
-</dialog>
-
-<dialog id="d-myntra" aria-labelledby="t-myntra" style="--bc:#ff3f6c">
-  <div class="dh"><span>Product case study · Myntra</span><button class="x" data-close aria-label="Close">✕</button></div>
-  <div class="db">
-    <h3 id="t-myntra">Getting the size right the first time on Myntra</h3>
-    <p class="frame">My own product analysis from public sources and from using Myntra as a shopper. I haven't worked with Myntra. The pain points are my observations and the ideas are hypotheses to test.</p>
-
-    <div class="brief">
-      <div><small>Problem</small><span>Clothes that don't fit come back, which costs the shopper days and Myntra a reverse pickup.</span></div>
-      <div><small>Users</small><span>Shoppers buying clothes online, above all when they try a new brand.</span></div>
-      <div><small>My bet</small><span>Help shoppers at the moment they pick a size, not after the parcel arrives.</span></div>
-      <div><small>Metrics I would track</small><span>Share of returns for size, exchanges vs refunds, and shoppers who use the size help.</span></div>
-    </div>
-
-    <h4>What we know</h4>
-    <div class="facts">
-      <div class="fact"><small>Size help today</small><span>Size suggestions based on a shopper's past purchases</span></div>
-      <div class="fact"><small>Why it matters</small><span>Myntra's CEO says half of revenue comes through these size and fit recommendations</span></div>
-      <div class="fact"><small>Returns</small><span>Most items show 14-day returns or exchange, with pickup 4 to 7 days after a request</span></div>
-      <div class="fact"><small>Industry</small><span>Fashion return rate in India was 17% in June 2026, per Unicommerce data</span></div>
-    </div>
-    <p style="margin-top:12px">Brands in India each use their own size charts, so the same "M" can fit very differently from one label to the next.</p>
-
-    <h4>How product operations run today</h4>
-    <div class="flow gap">
-      <span>Browse</span><i>→</i><span>Product page</span><i>→</i><span class="slow">Pick a size</span><i>→</i><span>Order</span><i>→</i><span>Open-box delivery</span><i>→</i><span>Doesn't fit</span><i>→</i><span class="slow">Pickup in 4 to 7 days</span><i>→</i><span>Refund or new size</span>
-    </div>
-
-    <h4>Pain points I see</h4>
-    <ul>
-      <li><b>Sizes don't travel between brands.</b> A shopper who wears M in one brand has to guess in the next.</li>
-      <li><b>New brands get the weakest help.</b> A suggestion built on past purchases has less to go on when the shopper has never bought that brand.</li>
-      <li><b>The fix comes late.</b> Once it doesn't fit, the shopper waits days for pickup and still doesn't have the right size.</li>
-    </ul>
-
-    <h4>Ideas: what we could do differently</h4>
-    <ol class="plan">
-      <li><b>"Fits like the one you kept."</b> Compare the size on screen with an item the shopper bought and didn't return, such as "this M fits like the jeans you kept".</li>
-      <li><b>A one-line fit note</b> summed up from reviews, like "runs small, many picked one size up", next to the size buttons.</li>
-      <li><b>Swap the size at the door.</b> With open-box delivery, let the shopper book the right size on the spot so it ships at once.</li>
-      <li><b>Ask one question on size returns.</b> "Too small or too big?" feeds straight back into the suggestion and the brand's size chart.</li>
-    </ol>
-
-    <h4>How I'd test it</h4>
-    <p>Start with one category where fit varies a lot, such as jeans. Show ideas 1 and 2 to half of shoppers for a few weeks, then compare size returns, exchanges and orders against the other half.</p>
-    <p class="src" style="margin-top:20px">Sources: <a href="https://yourstory.com/2025/11/ai-becomes-myntras-growth-engine-ceo-nandita-sinha" target="_blank" rel="noopener">YourStory, Myntra CEO on AI and fit (Nov 2025)</a> · <a href="https://zoutons.com/news/myntra-return-policy-refund-time-2026" target="_blank" rel="noopener">Zoutons, Myntra return policy summary (2026)</a> · <a href="https://www.clickpost.ai/blog/fashion-ecommerce-returns-statistics-india" target="_blank" rel="noopener">ClickPost, fashion returns in India</a></p>
-  </div>
-</dialog>
-
-<dialog id="d-innovist" aria-labelledby="t-innovist" style="--bc:#ffdd21">
-  <div class="dh"><span>Product case study · Innovist</span><button class="x" data-close aria-label="Close">✕</button></div>
-  <div class="db">
-    <h3 id="t-innovist">Four brands, one supply chain: how a personal care order moves at Innovist</h3>
-    <p class="frame">My own analysis from public information. I haven't worked with Innovist, and the slow points below are my hypotheses to test, not known problems.</p>
-    <div class="brief">
-      <div><small>Problem</small><span>Demand for a hero product can outrun production shared by four brands.</span></div>
-      <div><small>Users</small><span>Shoppers buying a hero product, and the ops and R&amp;D teams behind it.</span></div>
-      <div><small>My bet</small><span>One weekly demand vs stock view across brands beats four separate plans.</span></div>
-      <div><small>Metrics I would track</small><span>Stock-out days for top products, and share of reviews sent to the right team.</span></div>
-    </div>
-
-
-    <h4>What Innovist is</h4>
-    <div class="facts">
-      <div class="fact"><small>What</small><span>Multi-brand personal care company, haircare and skincare</span></div>
-      <div class="fact"><small>Brands</small><span>Bare Anatomy, Chemist at Play, SunScoop, Vinci Botanicals</span></div>
-      <div class="fact"><small>Founded</small><span>2018 by Rohit Chawla, Sifat Khurana and Vimal Bhola</span></div>
-      <div class="fact"><small>Funding</small><span>INR 136 Cr Series B, April 2025, led by ICICI Venture</span></div>
-    </div>
-    <p style="margin-top:12px">Innovist says it crossed INR 300 Cr in revenue in FY25, and it researches, makes and tests its own products. The new funding was earmarked partly for scaling operations.</p>
-
-    <h4>How product operations run today</h4>
-    <div class="flow gap">
-      <span>Demand per brand</span><i>→</i><span class="slow">Production plan</span><i>→</i><span>Batch made and tested</span><i>→</i><span class="slow">Stock split by channel</span><i>→</i><span>Order shipped</span><i>→</i><span>Review or return</span>
-    </div>
-
-    <h4>Where it could slow down</h4>
-    <ul>
-      <li><b>Four brands share one plan.</b> When a hero product spikes, it competes with other brands' products for production time.</li>
-      <li><b>Stock split across channels.</b> One channel can sell out while another still has stock of the same product.</li>
-      <li><b>Reviews don't reach the right team.</b> A review that says "late delivery" belongs to ops, and one that says "didn't suit me" belongs to R&amp;D. Mixed together, both get missed.</li>
-    </ul>
-
-    <h4>Ideas: what we could do differently</h4>
-    <ol class="plan">
-      <li><b>A weekly demand vs stock view</b> for the top products of each brand, so a spike shows before it becomes a stock-out.</li>
-      <li><b>An early stock-out alert</b> at a set number of days of cover, with one owner per product.</li>
-      <li><b>Tagged reviews and returns</b>, split into delivery, product and packaging, and sent to the right team every week.</li>
-    </ol>
-    <p class="src" style="margin-top:20px">Sources: <a href="https://inc42.com/startups/bare-anatomy/" target="_blank" rel="noopener">Inc42, Innovist's Series B (Apr 2025)</a> · <a href="https://innovist.com/pages/about-us" target="_blank" rel="noopener">Innovist, About us</a></p>
-  </div>
-</dialog>
-
-<dialog id="d-xportel" aria-labelledby="t-xportel" style="--bc:#4f8fd6">
-  <div class="dh"><span>Product case study · Xportel</span><button class="x" data-close aria-label="Close">✕</button></div>
-  <div class="db">
-    <h3 id="t-xportel">The gap between customs and last mile: where an SME's export gets stuck</h3>
-    <p class="frame">My own analysis from public information and Xportel's public tracking steps. I haven't worked with Xportel, and the slow points are hypotheses to test.</p>
-    <div class="brief">
-      <div><small>Problem</small><span>Exports slow down at handoffs, above all between customs and last mile.</span></div>
-      <div><small>Users</small><span>First-time SME exporters and digital-first brands selling abroad.</span></div>
-      <div><small>My bet</small><span>Catching document errors before pickup saves more time than speeding up later steps.</span></div>
-      <div><small>Metrics I would track</small><span>Share of shipments held at customs, time from clearance to last-mile pickup, and "where is it?" tickets.</span></div>
-    </div>
-
-
-    <h4>What Xportel is</h4>
-    <div class="facts">
-      <div class="fact"><small>What</small><span>Full-stack export platform for Indian SMEs and digital-first brands</span></div>
-      <div class="fact"><small>Founded</small><span>2023 by Anshul Mahindru, Darpan Lamba and Sanchit Narang</span></div>
-      <div class="fact"><small>Funding</small><span>Seed round led by Rukam Sitara and Flipkart Ventures (2025)</span></div>
-      <div class="fact"><small>Building next</small><span>Compliance automation, customs documents, post-shipment tracking</span></div>
-    </div>
-
-    <h4>How product operations run today</h4>
-    <div class="flow gap">
-      <span>Seller onboarded</span><i>→</i><span class="slow">Documents prepared</span><i>→</i><span>Pickup</span><i>→</i><span>Export customs</span><i>→</i><span>Flight</span><i>→</i><span class="slow">Import customs to last mile</span><i>→</i><span>Delivered</span>
-    </div>
-    <p style="margin-top:12px">The tracker shows customs and last mile as separate steps. That handoff, where one partner finishes and the next has to pick up, is where I'd look first.</p>
-
-    <h4>Where it could slow down</h4>
-    <ul>
-      <li><b>Document errors.</b> A first-time exporter misses a field or a code, and the shipment is held at customs.</li>
-      <li><b>Silent handoffs.</b> A parcel clears customs but waits before the last-mile partner picks it up, and nobody is alerted.</li>
-      <li><b>Anxious sellers.</b> SMEs ask "where is it?" because they can't see what happens between steps, which adds support load.</li>
-    </ul>
-
-    <h4>Ideas: what we could do differently</h4>
-    <ol class="plan">
-      <li><b>A document pre-check before pickup</b>, with a human reviewing any auto-filled fields on a seller's first few shipments.</li>
-      <li><b>A "stuck" alert</b> when a shipment sits in one step longer than usual, owned by one person each day.</li>
-      <li><b>A weekly list of the top reasons for holds</b>, fed back to product so the documents flow fixes the most common ones first.</li>
-    </ol>
-    <p class="src" style="margin-top:20px">Sources: <a href="https://india.entrepreneur.com/news-and-trends/rukam-sitara-and-flipkart-ventures-back-xportel/493479" target="_blank" rel="noopener">Entrepreneur India, Xportel's seed round (Jun 2025)</a></p>
-  </div>
-</dialog>
-
-<dialog id="d-avent" aria-labelledby="t-avent" style="--bc:#e0874a">
-  <div class="dh"><span>Product case study · Avent</span><button class="x" data-close aria-label="Close">✕</button></div>
-  <div class="db">
-    <h3 id="t-avent">Quote to cash without wrong prices: keeping an AI sales rep's quotes right</h3>
-    <p class="frame">My own analysis from Avent's public pages and product demo. I haven't worked with Avent or used the product, and the risk points are hypotheses.</p>
-    <div class="brief">
-      <div><small>Problem</small><span>A wrong part match or an old price can slip into a quote.</span></div>
-      <div><small>Users</small><span>Sales teams at industrial distributors, and the buyers they quote.</span></div>
-      <div><small>My bet</small><span>Have people review only the matches the AI is unsure about, so they check less and catch more.</span></div>
-      <div><small>Metrics I would track</small><span>Corrections per 100 quotes, quote-to-order time, and quotes sent with no edits.</span></div>
-    </div>
-
-
-    <h4>What Avent is</h4>
-    <div class="facts">
-      <div class="fact"><small>What</small><span>An AI inside sales rep for industrial distributors and manufacturers</span></div>
-      <div class="fact"><small>Does</small><span>Quoting, order entry, product search, ERP updates</span></div>
-      <div class="fact"><small>Channels</small><span>Watches email, fax and phone</span></div>
-      <div class="fact"><small>Company</small><span>Y Combinator, Summer 2025, San Francisco</span></div>
-    </div>
-    <p style="margin-top:12px">Avent says it generates over $200,000 in quotes a day for distributors in North America and the UK.</p>
-
-    <h4>How product operations run today</h4>
-    <div class="flow gap">
-      <span>Customer request</span><i>→</i><span class="slow">Product match</span><i>→</i><span>Price and quote</span><i>→</i><span class="slow">Customer correction</span><i>→</i><span>Purchase order matched</span><i>→</i><span>Sales order in ERP</span>
-    </div>
-
-    <h4>Where it could go wrong</h4>
-    <ul>
-      <li><b>Vague requests.</b> "Same bolts as last time, but stainless" can match the wrong part.</li>
-      <li><b>Prices that change.</b> A price can move between the quote and the purchase order.</li>
-      <li><b>Corrections that don't carry.</b> A customer's fix has to flow into the quote and the sales order, and their demo shows exactly that working.</li>
-    </ul>
-
-    <h4>Ideas: what we could do differently</h4>
-    <ol class="plan">
-      <li><b>A review queue by confidence.</b> A person checks only the product matches the AI is less sure about.</li>
-      <li><b>A quote vs purchase order check</b> that flags any change in price, quantity or part before the sales order is created.</li>
-      <li><b>A weekly corrections log</b> sorted by cause, shared with product so the most common mistakes get fixed first.</li>
-    </ol>
-    <p class="src" style="margin-top:20px">Sources: <a href="https://www.ycombinator.com/companies/avent" target="_blank" rel="noopener">Y Combinator, Avent company page</a></p>
-  </div>
-</dialog>
-
-<dialog id="d-koyal" aria-labelledby="t-koyal" style="--bc:#9a7cf0">
-  <div class="dh"><span>Product case study · Koyal</span><button class="x" data-close aria-label="Close">✕</button></div>
-  <div class="db">
-    <h3 id="t-koyal">Fewer reshoots: quality review for an AI film studio</h3>
-    <p class="frame">My own analysis from public coverage of Koyal. I haven't worked with Koyal, and the slow points are hypotheses to test.</p>
-    <div class="brief">
-      <div><small>Problem</small><span>Reshoot loops slow a film down and frustrate creators.</span></div>
-      <div><small>Users</small><span>Filmmakers and creators turning a script into a film.</span></div>
-      <div><small>My bet</small><span>Telling creators why a shot failed cuts reshoots more than switching models alone.</span></div>
-      <div><small>Metrics I would track</small><span>Reshoots per scene, time from script to rough cut, and creators who finish a first film.</span></div>
-    </div>
-
-
-    <h4>What Koyal is</h4>
-    <div class="facts">
-      <div class="fact"><small>What</small><span>Koyal Act 3, a suite that turns a full script into a finished film</span></div>
-      <div class="fact"><small>Founders</small><span>Mehul Agarwal and Gauri Agarwal</span></div>
-      <div class="fact"><small>Funding</small><span>$3.35M seed, reported Dec 2026</span></div>
-      <div class="fact"><small>How</small><span>Picks from 82 image, video and editing models for each shot</span></div>
-    </div>
-
-    <h4>How product operations run today</h4>
-    <div class="flow gap">
-      <span>Script uploaded</span><i>→</i><span>Assistant breaks it into scenes</span><i>→</i><span>Storyboards</span><i>→</i><span>Rough cut</span><i>→</i><span class="slow">Shot generated</span><i>→</i><span class="slow">Filmmaker reshoots</span><i>→</i><span>Final film</span>
-    </div>
-
-    <h4>Where it could slow down</h4>
-    <ul>
-      <li><b>Reshoot loops.</b> Each scene can be refined and reshot until the filmmaker is happy, and loops add time.</li>
-      <li><b>Consistency across models.</b> A character made by one model has to look the same in a shot made by another.</li>
-      <li><b>Unclear failures.</b> If a filmmaker can't tell why a shot failed, they guess and reshoot again.</li>
-    </ul>
-
-    <h4>Ideas: what we could do differently</h4>
-    <ol class="plan">
-      <li><b>A short shot checklist</b>: same character, matching voice, continuity with the last shot.</li>
-      <li><b>Tagged reshoot reasons</b>, so the team sees which shot types and models need reshoots most.</li>
-      <li><b>A first-film playbook for new creators</b>, built from the most common reshoot reasons.</li>
-    </ol>
-    <p class="src" style="margin-top:20px">Sources: <a href="https://siliconangle.com/2026/12/16/ai-filmmaking-startup-koyal-bags-3-35m-in-seed-funding-to-turn-scripts-into-feature-length-films/" target="_blank" rel="noopener">SiliconANGLE, Koyal's seed round (Dec 2026)</a></p>
-  </div>
-</dialog>
-
-<dialog id="d-sahu" aria-labelledby="t-sahu" style="--bc:#d01c2a">
-  <div class="dh"><span>Website · Sahu Associates</span><button class="x" data-close aria-label="Close">✕</button></div>
-  <div class="db">
-    <h3 id="t-sahu">A website for our construction-materials business</h3>
-    <p class="frame">A project for Sahu Associates Pvt. Ltd., my family's business, where I work on growth and business operations. In progress, December 2026.</p>
-    <div class="brief">
-      <div><small>Problem</small><span>Customers and businesses called again and again to ask if a product was available, and whether and when we could deliver it.</span></div>
-      <div><small>Users</small><span>Customers and the businesses we deal with across Bihar, buying cement, steel and other building materials.</span></div>
-      <div><small>Decision</small><span>A brand-first catalogue, grouped by how we work with each brand.</span></div>
-      <div><small>Metrics I would track</small><span>Enquiry calls the site answers before they happen, and enquiries per brand.</span></div>
-    </div>
-
-
-    <h4>The problem</h4>
-    <p>We work with 10+ brands as a dealer, distributor and sales promoter, and we deliver only within Bihar. Our customers, and the businesses we deal with, used to call us a lot with the same basic questions: is this product available, can you deliver it, and when? Answering those calls one by one made our days really hectic.</p>
-
-    <h4>What I built</h4>
-    <ol class="plan">
-      <li><b>An intro first.</b> Who we are and where we deliver, before anything else.</li>
-      <li><b>Brands grouped by relationship.</b> Dealership, distributor and sales promoter, so customers see how we work with each brand.</li>
-      <li><b>Tap a brand to see its products.</b> Each brand opens its own product list, such as cement, TMT bars and sheets.</li>
-    </ol>
-
-    <h4>Why it matters for ops</h4>
-    <p>Now people can see our brands, their products and where we deliver before they pick up the phone. That way the calls we do get can be about real orders and delivery times, not the basics.</p>
-  </div>
-</dialog>
-
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jayshvi Priya Sahu | Product and AI Operations</title>
+<meta name="description" content="Jayshvi Priya Sahu works in product and AI operations. At Kookar AI, she helped cut grocery order processing from 45 minutes to under 10. See her case studies.">
+<link rel="canonical" href="https://jayshvipriya1109-ai.github.io/jayshvi-portfolio/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://jayshvipriya1109-ai.github.io/jayshvi-portfolio/">
+<meta property="og:title" content="Jayshvi Priya Sahu | Product and AI Operations">
+<meta property="og:description" content="Jayshvi Priya Sahu works in product and AI operations. At Kookar AI, she helped cut grocery order processing from 45 minutes to under 10. See her case studies.">
+<meta property="og:image" content="https://jayshvipriya1109-ai.github.io/jayshvi-portfolio/share.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Jayshvi Priya Sahu, product and AI operations. I find where work gets stuck, and help fix it.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#d3e1f1">
+<link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preload" href="fonts/anek-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="styles.css">
+<script src="motion.js" defer></script>
 <script>
+/* Older links used #d-kookar and similar. Send them to the new pages. */
+(function () {
+  var pages = { kookar: "work/kookar-ai.html", sahu: "work/sahu-associates.html", myntra: "work/myntra.html", innovist: "work/innovist.html", xportel: "work/xportel.html", avent: "work/avent.html", koyal: "work/koyal.html", resume: "resume.pdf" };
+  var target = pages[location.hash.replace("#d-", "")];
+  if (target) location.replace(target);
+})();
+</script>
+<script type="application/ld+json">
 {
-const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
-
-/* charts */
-const grow = el => el.querySelectorAll('.fill').forEach(f => f.style.width = f.dataset.w + '%');
-const reset = el => el.querySelectorAll('.fill').forEach(f => f.style.width = '0');
-
-/* reveal */
-const io = new IntersectionObserver(es => es.forEach(e => {
-  if (!e.isIntersecting) return;
-  e.target.classList.add('in');
-  if (e.target.querySelector && e.target.querySelector('#mainChart')) setTimeout(() => grow(document.getElementById('mainChart')), 250);
-  io.unobserve(e.target);
-}), {threshold: .12});
-document.querySelectorAll('.rv').forEach(el => reduce ? el.classList.add('in') : io.observe(el));
-if (reduce) grow(document.getElementById('mainChart'));
-
-/* count-ups */
-const cio = new IntersectionObserver(es => es.forEach(e => {
-  if (!e.isIntersecting) return;
-  const el = e.target, n = +el.dataset.n, s = el.dataset.s || '';
-  cio.unobserve(el);
-  if (reduce) return;
-  const t0 = performance.now();
-  const tick = t => { const p = Math.min(1, (t - t0) / 1100); el.textContent = Math.round(n * (1 - Math.pow(1 - p, 3))) + s; if (p < 1) requestAnimationFrame(tick); };
-  requestAnimationFrame(tick);
-}), {threshold: .6});
-document.querySelectorAll('[data-n]').forEach(el => cio.observe(el));
-
-/* workflow loop highlight */
-const steps = [...document.querySelectorAll('#loop .step')];
-if (!reduce && steps.length) { let i = 0; setInterval(() => { steps.forEach((s, j) => s.classList.toggle('on', j === i)); i = (i + 1) % steps.length; }, 1600); }
-
-
-/* ===== motion layer ===== */
-/* stagger */
-document.querySelectorAll('.grid,.cases,.stats,.loop,.sk,.stages').forEach(g => [...g.children].forEach((c, i) => { c.style.transitionDelay = (i % 6) * 70 + 'ms'; }));
-
-/* scroll progress */
-const prog = document.getElementById('prog');
-const onScroll = () => { const h = document.documentElement; prog.style.width = (h.scrollTop / Math.max(1, h.scrollHeight - h.clientHeight)) * 100 + '%'; };
-addEventListener('scroll', onScroll, {passive: true}); onScroll();
-
-if (!reduce) {
-  /* cursor glow */
-  const glow = document.querySelector('.glow');
-  if (matchMedia('(pointer:fine)').matches) addEventListener('pointermove', e => { glow.style.left = e.clientX + 'px'; glow.style.top = e.clientY + 'px'; }, {passive: true});
-
-  /* typed roles */
-  const roles = ['AI Product Operations', 'Product thinking', 'Workflow design', 'Stakeholder coordination', 'Product case studies'];
-  const ty = document.getElementById('typed'); let ri = 0, ci = roles[0].length, del = true;
-  const typeStep = () => {
-    const w = roles[ri];
-    if (del) { ci--; if (ci <= 0) { del = false; ri = (ri + 1) % roles.length; } }
-    else { ci++; if (ci >= roles[ri].length) { del = true; ty.textContent = roles[ri]; return setTimeout(typeStep, 1800); } }
-    ty.textContent = roles[ri].slice(0, Math.max(0, ci)) || '\u00a0';
-    setTimeout(typeStep, del ? 35 : 70);
-  };
-  setTimeout(typeStep, 2200);
-
-  /* order workflow */
-  const nodes = [...document.querySelectorAll('#nodes .node')], pfill = document.getElementById('pfill'), ord = document.getElementById('ord');
-  let ni = 0, on = 1;
-  setInterval(() => {
-    nodes.forEach((n, j) => { n.classList.toggle('on', j === ni); n.classList.toggle('done', j < ni); });
-    pfill.style.width = ((ni + 1) / nodes.length) * 100 + '%';
-    ni++;
-    if (ni >= nodes.length) { ni = 0; on++; setTimeout(() => { ord.textContent = 'Order #' + String(on).padStart(4, '0'); pfill.style.transition = 'none'; pfill.style.width = '0'; requestAnimationFrame(() => requestAnimationFrame(() => pfill.style.transition = '')); }, 650); }
-  }, 750);
-
-  /* card tilt + light */
-  if (matchMedia('(pointer:fine)').matches) document.querySelectorAll('.card').forEach(c => {
-    const po = c.querySelector('.poster');
-    c.addEventListener('pointermove', e => {
-      const r = c.getBoundingClientRect(), x = (e.clientX - r.left) / r.width, y = (e.clientY - r.top) / r.height;
-      c.style.transform = `perspective(800px) rotateX(${(0.5 - y) * 6}deg) rotateY(${(x - 0.5) * 8}deg) translateY(-3px)`;
-      po.style.setProperty('--mx', x * 100 + '%'); po.style.setProperty('--my', y * 100 + '%');
-    });
-    c.addEventListener('pointerleave', () => { c.style.transform = ''; });
-  });
-}
-
-
-/* animated avatar: eyes follow the cursor or a finger */
-{
-  const av = document.getElementById('avatar'), toon = av.querySelector('.toon'), head = toon.querySelector('.head');
-  const irises = [...toon.querySelectorAll('.iris')];
-  let last = 0, tx = 0, ty = 0, cx = 0, cy = 0;
-  const look = (x, y) => {
-    const r = av.getBoundingClientRect();
-    const ox = r.left + r.width / 2, oy = r.top + r.height * 0.46;
-    const dx = x - ox, dy = y - oy, d = Math.hypot(dx, dy) || 1, k = Math.min(1, d / 260);
-    tx = (dx / d) * 3.6 * k; ty = (dy / d) * 2.2 * k;
-    head.style.transform = `translate(${(dx / d) * 2.2 * k}px,${(dy / d) * 1.4 * k}px) rotate(${(dx / d) * 2.5 * k}deg)`;
-    last = performance.now();
-  };
-  addEventListener('pointermove', e => look(e.clientX, e.clientY), {passive: true});
-  addEventListener('pointerdown', e => look(e.clientX, e.clientY), {passive: true});
-  addEventListener('touchmove', e => { const t = e.touches[0]; if (t) look(t.clientX, t.clientY); }, {passive: true});
-  const frame = t => {
-    if (!reduce && t - last > 3200 && Math.random() < 0.012) { const a = Math.random() * Math.PI * 2; tx = Math.cos(a) * 3; ty = Math.sin(a) * 1.8; head.style.transform = ''; }
-    cx += (tx - cx) * 0.18; cy += (ty - cy) * 0.18;
-    irises.forEach(i => i.setAttribute('transform', `translate(${cx.toFixed(2)} ${cy.toFixed(2)})`));
-    requestAnimationFrame(frame);
-  };
-  requestAnimationFrame(frame);
-  if (!reduce) { const blink = () => { toon.classList.add('blink'); setTimeout(() => toon.classList.remove('blink'), 140); setTimeout(blink, 2600 + Math.random() * 3200); }; setTimeout(blink, 1800); }
-  av.addEventListener('click', () => { av.classList.toggle('real'); av.setAttribute('aria-label', av.classList.contains('real') ? 'Photo of Jayshvi. Tap to see the animated drawing' : 'Animated drawing of Jayshvi. Tap to see her photo'); });
-}
-
-/* light up a dialog's flow, step by step */
-const lightFlow = d => {
-  const chips = [...d.querySelectorAll('.flow span')];
-  chips.forEach(c => c.classList.remove('lit'));
-  if (reduce) return;
-  chips.forEach((c, i) => setTimeout(() => c.classList.add('lit'), 350 + i * 260));
-};
-
-/* dialogs */
-let lastFocus = null;
-const openD = id => {
-  const d = document.getElementById(id); if (!d) return;
-  lastFocus = document.activeElement;
-  d.showModal();
-  const db = d.querySelector('.db'); if (db) db.scrollTop = 0;
-  const ch = d.querySelector('.chart'); if (ch) { reset(ch); setTimeout(() => grow(ch), reduce ? 0 : 200); }
-  lightFlow(d);
-  if (location.hash !== '#' + id) history.replaceState(null, '', '#' + id);
-};
-document.querySelectorAll('[data-open]').forEach(b => b.addEventListener('click', e => { e.preventDefault(); openD(b.dataset.open); }));
-document.querySelectorAll('dialog').forEach(d => {
-  d.addEventListener('click', e => { if (e.target === d) d.close(); });
-  d.querySelector('[data-close]').addEventListener('click', () => d.close());
-  d.addEventListener('close', () => { history.replaceState(null, '', location.pathname + location.search); if (lastFocus) lastFocus.focus(); });
-});
-if (location.hash.startsWith('#d-')) openD(location.hash.slice(1));
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Jayshvi Priya Sahu",
+  "url": "https://jayshvipriya1109-ai.github.io/jayshvi-portfolio/",
+  "image": "https://jayshvipriya1109-ai.github.io/jayshvi-portfolio/profile.jpg",
+  "sameAs": [
+    "https://www.linkedin.com/in/jayshvi-p-802176303"
+  ],
+  "alumniOf": {
+    "@type": "CollegeOrUniversity",
+    "name": "Lovely Professional University"
+  },
+  "worksFor": {
+    "@type": "Organization",
+    "name": "Sahu Associates Pvt. Ltd."
+  }
 }
 </script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-head">
+  <div class="wrap">
+    <a class="site-name" href="#top">Jayshvi<span> Priya Sahu</span></a>
+    <button class="menu-btn" type="button" popovertarget="site-nav" aria-label="Where to? Site menu">Where to?</button>
+    <nav class="site-nav" id="site-nav" aria-label="Main" popover>
+      <a href="#work">Work</a>
+      <a href="#case-studies">Case studies</a>
+      <a href="#about">About</a>
+      <a href="resume.pdf">Resume</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+<section class="hero" aria-labelledby="hi">
+  <div class="wrap">
+    <div class="hero-copy">
+      <p class="hello">Hi, I’m Jayshvi.</p>
+      <h1 id="hi"><span class="ln"><span>I find where</span></span> <span class="ln"><span>work gets stuck,</span></span> <span class="ln"><span>and help fix it.</span></span></h1>
+    </div>
+    <img class="portrait" src="profile.jpg" width="480" height="480" alt="Jayshvi Priya Sahu">
+  </div>
+  <svg class="thread" viewBox="0 0 1440 150" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+    <path class="t-line" pathLength="100" d="M-400 84H560"/>
+    <path class="t-knot" pathLength="100" d="M560 84C640 84 676 20 716 30S700 132 650 122 640 22 730 24 800 128 740 132 662 74 720 50 830 40 812 92 740 100 770 62 850 84 880 84"/>
+    <path class="t-fix" pathLength="100" d="M560 84H880"/>
+    <path class="t-line two" pathLength="100" d="M880 84H1840"/>
+  </svg>
+</section>
+
+<section class="scene time" aria-labelledby="time-title">
+  <div class="pin">
+    <div class="wrap">
+      <h2 class="sr" id="time-title">At Kookar AI, one grocery order went from 45 minutes to under 10</h2>
+      <p class="count" aria-hidden="true"><span class="live"><span><i>45</i><i>44</i><i>43</i><i>42</i><i>41</i><i>40</i><i>39</i><i>38</i><i>37</i><i>36</i><i>35</i><i>34</i><i>33</i><i>32</i><i>31</i><i>30</i><i>29</i><i>28</i><i>27</i><i>26</i><i>25</i><i>24</i><i>23</i><i>22</i><i>21</i><i>20</i><i>19</i><i>18</i><i>17</i><i>16</i><i>15</i><i>14</i><i>13</i><i>12</i><i>11</i><i>10</i></span></span><span class="still">45 to under 10</span> <small>minutes</small></p>
+      <div class="ticks" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i class="cut" style="--i:34"></i><i class="cut" style="--i:33"></i><i class="cut" style="--i:32"></i><i class="cut" style="--i:31"></i><i class="cut" style="--i:30"></i><i class="cut" style="--i:29"></i><i class="cut" style="--i:28"></i><i class="cut" style="--i:27"></i><i class="cut" style="--i:26"></i><i class="cut" style="--i:25"></i><i class="cut" style="--i:24"></i><i class="cut" style="--i:23"></i><i class="cut" style="--i:22"></i><i class="cut" style="--i:21"></i><i class="cut" style="--i:20"></i><i class="cut" style="--i:19"></i><i class="cut" style="--i:18"></i><i class="cut" style="--i:17"></i><i class="cut" style="--i:16"></i><i class="cut" style="--i:15"></i><i class="cut" style="--i:14"></i><i class="cut" style="--i:13"></i><i class="cut" style="--i:12"></i><i class="cut" style="--i:11"></i><i class="cut" style="--i:10"></i><i class="cut" style="--i:9"></i><i class="cut" style="--i:8"></i><i class="cut" style="--i:7"></i><i class="cut" style="--i:6"></i><i class="cut" style="--i:5"></i><i class="cut" style="--i:4"></i><i class="cut" style="--i:3"></i><i class="cut" style="--i:2"></i><i class="cut" style="--i:1"></i><i class="cut" style="--i:0"></i></div>
+      <div class="says">
+        <p class="s1">That’s how long it took to process one grocery order at Kookar AI.</p>
+        <p class="s2">So I followed real orders and timed every step.</p>
+        <p class="s3">Under 10 minutes now. I was one part of the team that got it there.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="scene ride" id="work" aria-labelledby="ride-title">
+  <div class="pin">
+    <div class="wrap ride-head">
+      <p class="via"><img src="logos/kookar.svg" width="32" height="32" alt="">Kookar AI</p>
+      <h2 id="ride-title">Follow one order</h2>
+      <p><b>Red</b> is where it waited: at the cart check, and in every handoff.</p>
+    </div>
+    <div class="track">
+      <ol>
+        <li class="" style="--k:0">
+          <div class="panel-art"><svg class="art " viewBox="0 0 480 340" role="img" aria-label="A grocery cart filling with items"><g class="m-drop" style="--d:.0"><rect class="b" x="170" y="86" width="54" height="104" rx="8"/><path class="b" d="M170 92l27-28 27 28z"/></g><g class="m-drop" style="--d:.18"><circle class="y" cx="262" cy="150" r="33"/><path class="la" d="M262 118q2-16 14-20"/></g><g class="m-drop" style="--d:.36"><rect class="c" x="306" y="98" width="42" height="96" rx="10"/><rect class="c" x="316" y="76" width="22" height="18" rx="4"/></g><path class="la" d="M76 92h42l12 44"/><path class="a" d="M124 164H392l-26 92H148z"/><path class="lc" d="M186 184l8 54M232 184l3 54M282 184l-3 54M330 184l-8 54"/><circle class="a" cx="182" cy="288" r="17"/><circle class="a" cx="334" cy="288" r="17"/></svg></div>
+          <div class="rail" aria-hidden="true"><i></i></div>
+          <h3>AI builds the cart</h3>
+          <p>Kookar AI fills a grocery cart for each household.</p>
+        </li>
+        <li class="slow" style="--k:1">
+          <div class="panel-art"><svg class="art " viewBox="0 0 480 340" role="img" aria-label="A person's checklist for an AI cart, with one item crossed out"><rect class="c" x="104" y="48" width="236" height="248" rx="14"/><rect class="a m-pop" style="--d:0.0" x="132" y="89" width="30" height="30" rx="7"/><path class="lc m-pop" style="--d:0.0" d="m139 104 6 7 11-13"/><rect class="b" x="180" y="97" width="120" height="14" rx="7"/><rect class="a m-pop" style="--d:0.2" x="132" y="149" width="30" height="30" rx="7"/><path class="lc m-pop" style="--d:0.2" d="m139 164 6 7 11-13"/><rect class="b" x="180" y="157" width="92" height="14" rx="7"/><rect class="r m-pop" style="--d:0.4" x="132" y="209" width="30" height="30" rx="7"/><path class="lc m-pop" style="--d:0.4" d="M140 217l14 14M154 217l-14 14"/><rect class="b" x="180" y="217" width="108" height="14" rx="7"/><g class="m-slide"><circle class="glass" cx="318" cy="214" r="50"/><path class="la fat" d="M354 250l42 42"/></g></svg><b class="wait">20 to 30 min</b></div>
+          <div class="rail" aria-hidden="true"><i></i></div>
+          <h3>A person checks it</h3>
+          <p>I looked for the right items and sensible suggestions. Preparing and checking one cart took 20 to 30 minutes.</p>
+        </li>
+        <li class="" style="--k:2">
+          <div class="panel-art"><svg class="art " viewBox="0 0 480 340" role="img" aria-label="Ten shopping apps and more, with one chosen for the order"><rect class="c m-pop" style="--d:0.00" x="52" y="84" width="64" height="72" rx="14"/><rect class="b m-pop" style="--d:0.05" x="129" y="84" width="64" height="72" rx="14"/><rect class="c m-pop" style="--d:0.10" x="206" y="84" width="64" height="72" rx="14"/><rect class="b m-pop" style="--d:0.15" x="283" y="84" width="64" height="72" rx="14"/><rect class="c m-pop" style="--d:0.20" x="360" y="84" width="64" height="72" rx="14"/><rect class="b m-pop" style="--d:0.25" x="52" y="170" width="64" height="72" rx="14"/><rect class="c m-pop" style="--d:0.30" x="129" y="170" width="64" height="72" rx="14"/><rect class="a m-pop" style="--d:0.35" x="206" y="170" width="64" height="72" rx="14"/><rect class="c m-pop" style="--d:0.40" x="283" y="170" width="64" height="72" rx="14"/><rect class="b m-pop" style="--d:0.45" x="360" y="170" width="64" height="72" rx="14"/><path class="lc" d="m229 206 10 11 19-22"/><path class="la" d="M240 274v34M223 291h34"/></svg></div>
+          <div class="rail" aria-hidden="true"><i></i></div>
+          <h3>The order is placed</h3>
+          <p>Across 10+ shopping apps, including Blinkit, Zepto, BigBasket and Swiggy Instamart.</p>
+        </li>
+        <li class="" style="--k:3">
+          <div class="panel-art"><svg class="art " viewBox="0 0 480 340" role="img" aria-label="A grocery bag at a front door, checked"><rect class="b" x="120" y="34" width="156" height="262" rx="8"/><circle class="c" cx="252" cy="172" r="8"/><path class="la" d="M60 298H420"/><g class="m-drop"><path class="a" d="M262 178h106l10 118H252z"/><path class="la" d="M290 178v-14a25 25 0 0 1 50 0v14"/><path class="lc" d="m296 236 14 16 26-32"/></g></svg></div>
+          <div class="rail" aria-hidden="true"><i></i></div>
+          <h3>Delivery is checked</h3>
+          <p>Someone confirms what arrived.</p>
+        </li>
+        <li class="" style="--k:4">
+          <div class="panel-art"><svg class="art " viewBox="0 0 480 340" role="img" aria-label="An invoice"><g class="m-print"><path class="c" d="M150 40H330V300l-18-14-18 14-18-14-18 14-18-14-18 14-18-14-18 14-18-14-18 14z"/><rect class="a" x="176" y="70" width="70" height="14" rx="7"/><path class="lb" d="M176 116h80M176 148h64M176 180h88M290 116h16M290 148h16M290 180h16"/><path class="la" d="M176 218H306"/><rect class="a" x="258" y="236" width="48" height="16" rx="8"/></g></svg></div>
+          <div class="rail" aria-hidden="true"><i></i></div>
+          <h3>The invoice is filed</h3>
+          <p>Orders and invoices are verified, and the wallet ledger is kept up to date.</p>
+        </li>
+        <li class="" style="--k:5">
+          <div class="panel-art"><svg class="art " viewBox="0 0 480 340" role="img" aria-label="Shelves of stock being counted"><g class="m-drop" style="--d:0.00"><rect class="a" x="92" y="88" width="46" height="72" rx="8"/></g><g class="m-drop" style="--d:0.08"><rect class="b" x="150" y="106" width="46" height="54" rx="8"/></g><g class="m-drop" style="--d:0.16"><rect class="a" x="208" y="88" width="46" height="72" rx="8"/></g><g class="m-drop" style="--d:0.24"><rect class="c" x="266" y="100" width="46" height="60" rx="8"/></g><g class="m-drop" style="--d:0.32"><rect class="b" x="324" y="88" width="46" height="72" rx="8"/></g><g class="m-drop" style="--d:0.40"><rect class="c" x="92" y="216" width="46" height="58" rx="8"/></g><g class="m-drop" style="--d:0.48"><rect class="a" x="150" y="202" width="46" height="72" rx="8"/></g><g class="m-drop" style="--d:0.56"><rect class="b" x="208" y="216" width="46" height="58" rx="8"/></g><g class="m-drop" style="--d:0.64"><rect class="a" x="266" y="202" width="46" height="72" rx="8"/></g><path class="la fat" d="M70 166H400M70 280H400"/><path class="la dash" d="M326 202h44v72h-44z"/></svg></div>
+          <div class="rail" aria-hidden="true"><i></i></div>
+          <h3>Stock is reconciled</h3>
+          <p>Inventory is brought up to date, and the order is done.</p>
+        </li>
+      </ol>
+      <span class="rider" aria-hidden="true"></span>
+    </div>
+  </div>
+</section>
+
+<section class="wrap day" aria-labelledby="day-title">
+  <h2 class="rv" id="day-title">What I was looking after</h2>
+  <div class="units">
+    <figure class="homes"><div aria-hidden="true"><svg class="u" style="--i:0" viewBox="0 0 20 20"><path d="M10 2 1 10h2.500v8h13v-8H19z"/></svg><svg class="u" style="--i:1" viewBox="0 0 20 20"><path d="M10 2 1 10h2.500v8h13v-8H19z"/></svg><svg class="u" style="--i:3" viewBox="0 0 20 20"><path d="M10 2 1 10h2.500v8h13v-8H19z"/></svg><svg class="u" style="--i:4" viewBox="0 0 20 20"><path d="M10 2 1 10h2.500v8h13v-8H19z"/></svg><svg class="u" style="--i:5" viewBox="0 0 20 20"><path d="M10 2 1 10h2.500v8h13v-8H19z"/></svg><svg class="u" style="--i:6" viewBox="0 0 20 20"><path d="M10 2 1 10h2.500v8h13v-8H19z"/></svg><svg class="u" style="--i:8" viewBox="0 0 20 20"><path d="M10 2 1 10h2.500v8h13v-8H19z"/></svg><svg class="u" style="--i:9" viewBox="0 0 20 20"><path d="M10 2 1 10h2.500v8h13v-8H19z"/></svg><svg class="u" style="--i:10" viewBox="0 0 20 20"><path d="M10 2 1 10h2.500v8h13v-8H19z"/></svg><svg class="u" style="--i:12" viewBox="0 0 20 20"><path d="M10 2 1 10h2.500v8h13v-8H19z"/></svg><svg class="u" style="--i:13" viewBox="0 0 20 20"><path d="M10 2 1 10h2.500v8h13v-8H19z"/></svg><svg class="u" style="--i:14" viewBox="0 0 20 20"><path d="M10 2 1 10h2.500v8h13v-8H19z"/></svg><svg class="u" style="--i:15" viewBox="0 0 20 20"><path d="M10 2 1 10h2.500v8h13v-8H19z"/></svg><svg class="u" style="--i:17" viewBox="0 0 20 20"><path d="M10 2 1 10h2.500v8h13v-8H19z"/></svg><svg class="u" style="--i:18" viewBox="0 0 20 20"><path d="M10 2 1 10h2.500v8h13v-8H19z"/></svg><svg class="u" style="--i:19" viewBox="0 0 20 20"><path d="M10 2 1 10h2.500v8h13v-8H19z"/></svg><svg class="u" style="--i:21" viewBox="0 0 20 20"><path d="M10 2 1 10h2.500v8h13v-8H19z"/></svg><svg class="u" style="--i:22" viewBox="0 0 20 20"><path d="M10 2 1 10h2.500v8h13v-8H19z"/></svg><svg class="u" style="--i:23" viewBox="0 0 20 20"><path d="M10 2 1 10h2.500v8h13v-8H19z"/></svg><svg class="u" style="--i:24" viewBox="0 0 20 20"><path d="M10 2 1 10h2.500v8h13v-8H19z"/></svg><svg class="u" style="--i:26" viewBox="0 0 20 20"><path d="M10 2 1 10h2.500v8h13v-8H19z"/></svg><svg class="u" style="--i:27" viewBox="0 0 20 20"><path d="M10 2 1 10h2.500v8h13v-8H19z"/></svg><svg class="u" style="--i:28" viewBox="0 0 20 20"><path d="M10 2 1 10h2.500v8h13v-8H19z"/></svg><svg class="u" style="--i:29" viewBox="0 0 20 20"><path d="M10 2 1 10h2.500v8h13v-8H19z"/></svg><svg class="u" style="--i:31" viewBox="0 0 20 20"><path d="M10 2 1 10h2.500v8h13v-8H19z"/></svg><svg class="u" style="--i:32" viewBox="0 0 20 20"><path d="M10 2 1 10h2.500v8h13v-8H19z"/></svg><svg class="u" style="--i:33" viewBox="0 0 20 20"><path d="M10 2 1 10h2.500v8h13v-8H19z"/></svg><svg class="u" style="--i:35" viewBox="0 0 20 20"><path d="M10 2 1 10h2.500v8h13v-8H19z"/></svg><svg class="u" style="--i:36" viewBox="0 0 20 20"><path d="M10 2 1 10h2.500v8h13v-8H19z"/></svg><svg class="u" style="--i:37" viewBox="0 0 20 20"><path d="M10 2 1 10h2.500v8h13v-8H19z"/></svg><svg class="u" style="--i:38" viewBox="0 0 20 20"><path d="M10 2 1 10h2.500v8h13v-8H19z"/></svg><svg class="u" style="--i:40" viewBox="0 0 20 20"><path d="M10 2 1 10h2.500v8h13v-8H19z"/></svg><svg class="u" style="--i:41" viewBox="0 0 20 20"><path d="M10 2 1 10h2.500v8h13v-8H19z"/></svg><svg class="u" style="--i:42" viewBox="0 0 20 20"><path d="M10 2 1 10h2.500v8h13v-8H19z"/></svg><svg class="u" style="--i:44" viewBox="0 0 20 20"><path d="M10 2 1 10h2.500v8h13v-8H19z"/></svg><svg class="u" style="--i:45" viewBox="0 0 20 20"><path d="M10 2 1 10h2.500v8h13v-8H19z"/></svg><svg class="u" style="--i:46" viewBox="0 0 20 20"><path d="M10 2 1 10h2.500v8h13v-8H19z"/></svg><svg class="u" style="--i:47" viewBox="0 0 20 20"><path d="M10 2 1 10h2.500v8h13v-8H19z"/></svg><svg class="u" style="--i:49" viewBox="0 0 20 20"><path d="M10 2 1 10h2.500v8h13v-8H19z"/></svg><svg class="u" style="--i:50" viewBox="0 0 20 20"><path d="M10 2 1 10h2.500v8h13v-8H19z"/></svg><svg class="u" style="--i:51" viewBox="0 0 20 20"><path d="M10 2 1 10h2.500v8h13v-8H19z"/></svg><svg class="u" style="--i:53" viewBox="0 0 20 20"><path d="M10 2 1 10h2.500v8h13v-8H19z"/></svg><svg class="u" style="--i:54" viewBox="0 0 20 20"><path d="M10 2 1 10h2.500v8h13v-8H19z"/></svg><svg class="u" style="--i:55" viewBox="0 0 20 20"><path d="M10 2 1 10h2.500v8h13v-8H19z"/></svg><svg class="u" style="--i:56" viewBox="0 0 20 20"><path d="M10 2 1 10h2.500v8h13v-8H19z"/></svg><svg class="u" style="--i:58" viewBox="0 0 20 20"><path d="M10 2 1 10h2.500v8h13v-8H19z"/></svg><svg class="u" style="--i:59" viewBox="0 0 20 20"><path d="M10 2 1 10h2.500v8h13v-8H19z"/></svg><svg class="u" style="--i:60" viewBox="0 0 20 20"><path d="M10 2 1 10h2.500v8h13v-8H19z"/></svg><svg class="u" style="--i:62" viewBox="0 0 20 20"><path d="M10 2 1 10h2.500v8h13v-8H19z"/></svg><svg class="u" style="--i:63" viewBox="0 0 20 20"><path d="M10 2 1 10h2.500v8h13v-8H19z"/></svg><svg class="u" style="--i:64" viewBox="0 0 20 20"><path d="M10 2 1 10h2.500v8h13v-8H19z"/></svg><svg class="u" style="--i:65" viewBox="0 0 20 20"><path d="M10 2 1 10h2.500v8h13v-8H19z"/></svg><svg class="u" style="--i:67" viewBox="0 0 20 20"><path d="M10 2 1 10h2.500v8h13v-8H19z"/></svg><svg class="u" style="--i:68" viewBox="0 0 20 20"><path d="M10 2 1 10h2.500v8h13v-8H19z"/></svg><svg class="u" style="--i:69" viewBox="0 0 20 20"><path d="M10 2 1 10h2.500v8h13v-8H19z"/></svg><svg class="u" style="--i:71" viewBox="0 0 20 20"><path d="M10 2 1 10h2.500v8h13v-8H19z"/></svg><svg class="u" style="--i:72" viewBox="0 0 20 20"><path d="M10 2 1 10h2.500v8h13v-8H19z"/></svg><svg class="u" style="--i:73" viewBox="0 0 20 20"><path d="M10 2 1 10h2.500v8h13v-8H19z"/></svg><svg class="u" style="--i:74" viewBox="0 0 20 20"><path d="M10 2 1 10h2.500v8h13v-8H19z"/></svg><svg class="u" style="--i:76" viewBox="0 0 20 20"><path d="M10 2 1 10h2.500v8h13v-8H19z"/></svg><svg class="u" style="--i:77" viewBox="0 0 20 20"><path d="M10 2 1 10h2.500v8h13v-8H19z"/></svg><svg class="u" style="--i:78" viewBox="0 0 20 20"><path d="M10 2 1 10h2.500v8h13v-8H19z"/></svg><svg class="u" style="--i:79" viewBox="0 0 20 20"><path d="M10 2 1 10h2.500v8h13v-8H19z"/></svg><svg class="u" style="--i:81" viewBox="0 0 20 20"><path d="M10 2 1 10h2.500v8h13v-8H19z"/></svg><svg class="u" style="--i:82" viewBox="0 0 20 20"><path d="M10 2 1 10h2.500v8h13v-8H19z"/></svg><svg class="u" style="--i:83" viewBox="0 0 20 20"><path d="M10 2 1 10h2.500v8h13v-8H19z"/></svg><svg class="u" style="--i:85" viewBox="0 0 20 20"><path d="M10 2 1 10h2.500v8h13v-8H19z"/></svg><svg class="u" style="--i:86" viewBox="0 0 20 20"><path d="M10 2 1 10h2.500v8h13v-8H19z"/></svg><svg class="u" style="--i:87" viewBox="0 0 20 20"><path d="M10 2 1 10h2.500v8h13v-8H19z"/></svg><svg class="u" style="--i:88" viewBox="0 0 20 20"><path d="M10 2 1 10h2.500v8h13v-8H19z"/></svg><svg class="u" style="--i:90" viewBox="0 0 20 20"><path d="M10 2 1 10h2.500v8h13v-8H19z"/></svg><svg class="u" style="--i:91" viewBox="0 0 20 20"><path d="M10 2 1 10h2.500v8h13v-8H19z"/></svg><svg class="u" style="--i:92" viewBox="0 0 20 20"><path d="M10 2 1 10h2.500v8h13v-8H19z"/></svg><svg class="u" style="--i:94" viewBox="0 0 20 20"><path d="M10 2 1 10h2.500v8h13v-8H19z"/></svg><svg class="u" style="--i:95" viewBox="0 0 20 20"><path d="M10 2 1 10h2.500v8h13v-8H19z"/></svg><svg class="u" style="--i:96" viewBox="0 0 20 20"><path d="M10 2 1 10h2.500v8h13v-8H19z"/></svg><svg class="u" style="--i:97" viewBox="0 0 20 20"><path d="M10 2 1 10h2.500v8h13v-8H19z"/></svg><svg class="u" style="--i:99" viewBox="0 0 20 20"><path d="M10 2 1 10h2.500v8h13v-8H19z"/></svg></div><figcaption><b>100+</b> households supported</figcaption></figure>
+    <figure class="bills"><div aria-hidden="true"><svg class="u" style="--i:0" viewBox="0 0 20 20"><path d="M4 2h12v16l-2-1.500-2 1.500-2-1.500-2 1.500-2-1.500L4 18z"/></svg><svg class="u" style="--i:4" viewBox="0 0 20 20"><path d="M4 2h12v16l-2-1.500-2 1.500-2-1.500-2 1.500-2-1.500L4 18z"/></svg><svg class="u" style="--i:8" viewBox="0 0 20 20"><path d="M4 2h12v16l-2-1.500-2 1.500-2-1.500-2 1.500-2-1.500L4 18z"/></svg><svg class="u" style="--i:12" viewBox="0 0 20 20"><path d="M4 2h12v16l-2-1.500-2 1.500-2-1.500-2 1.500-2-1.500L4 18z"/></svg><svg class="u" style="--i:16" viewBox="0 0 20 20"><path d="M4 2h12v16l-2-1.500-2 1.500-2-1.500-2 1.500-2-1.500L4 18z"/></svg><svg class="u" style="--i:20" viewBox="0 0 20 20"><path d="M4 2h12v16l-2-1.500-2 1.500-2-1.500-2 1.500-2-1.500L4 18z"/></svg><svg class="u" style="--i:24" viewBox="0 0 20 20"><path d="M4 2h12v16l-2-1.500-2 1.500-2-1.500-2 1.500-2-1.500L4 18z"/></svg><svg class="u" style="--i:28" viewBox="0 0 20 20"><path d="M4 2h12v16l-2-1.500-2 1.500-2-1.500-2 1.500-2-1.500L4 18z"/></svg><svg class="u" style="--i:32" viewBox="0 0 20 20"><path d="M4 2h12v16l-2-1.500-2 1.500-2-1.500-2 1.500-2-1.500L4 18z"/></svg><svg class="u" style="--i:36" viewBox="0 0 20 20"><path d="M4 2h12v16l-2-1.500-2 1.500-2-1.500-2 1.500-2-1.500L4 18z"/></svg><svg class="u" style="--i:40" viewBox="0 0 20 20"><path d="M4 2h12v16l-2-1.500-2 1.500-2-1.500-2 1.500-2-1.500L4 18z"/></svg><svg class="u" style="--i:44" viewBox="0 0 20 20"><path d="M4 2h12v16l-2-1.500-2 1.500-2-1.500-2 1.500-2-1.500L4 18z"/></svg><svg class="u" style="--i:48" viewBox="0 0 20 20"><path d="M4 2h12v16l-2-1.500-2 1.500-2-1.500-2 1.500-2-1.500L4 18z"/></svg><svg class="u" style="--i:52" viewBox="0 0 20 20"><path d="M4 2h12v16l-2-1.500-2 1.500-2-1.500-2 1.500-2-1.500L4 18z"/></svg><svg class="u" style="--i:56" viewBox="0 0 20 20"><path d="M4 2h12v16l-2-1.500-2 1.500-2-1.500-2 1.500-2-1.500L4 18z"/></svg><svg class="u" style="--i:60" viewBox="0 0 20 20"><path d="M4 2h12v16l-2-1.500-2 1.500-2-1.500-2 1.500-2-1.500L4 18z"/></svg><svg class="u" style="--i:64" viewBox="0 0 20 20"><path d="M4 2h12v16l-2-1.500-2 1.500-2-1.500-2 1.500-2-1.500L4 18z"/></svg><svg class="u" style="--i:68" viewBox="0 0 20 20"><path d="M4 2h12v16l-2-1.500-2 1.500-2-1.500-2 1.500-2-1.500L4 18z"/></svg><svg class="u" style="--i:72" viewBox="0 0 20 20"><path d="M4 2h12v16l-2-1.500-2 1.500-2-1.500-2 1.500-2-1.500L4 18z"/></svg><svg class="u" style="--i:76" viewBox="0 0 20 20"><path d="M4 2h12v16l-2-1.500-2 1.500-2-1.500-2 1.500-2-1.500L4 18z"/></svg><svg class="u soft" style="--i:80" viewBox="0 0 20 20"><path d="M4 2h12v16l-2-1.500-2 1.500-2-1.500-2 1.500-2-1.500L4 18z"/></svg><svg class="u soft" style="--i:84" viewBox="0 0 20 20"><path d="M4 2h12v16l-2-1.500-2 1.500-2-1.500-2 1.500-2-1.500L4 18z"/></svg><svg class="u soft" style="--i:88" viewBox="0 0 20 20"><path d="M4 2h12v16l-2-1.500-2 1.500-2-1.500-2 1.500-2-1.500L4 18z"/></svg><svg class="u soft" style="--i:92" viewBox="0 0 20 20"><path d="M4 2h12v16l-2-1.500-2 1.500-2-1.500-2 1.500-2-1.500L4 18z"/></svg><svg class="u soft" style="--i:96" viewBox="0 0 20 20"><path d="M4 2h12v16l-2-1.500-2 1.500-2-1.500-2 1.500-2-1.500L4 18z"/></svg></div><figcaption><b>120+</b> orders a day, urgent ones included</figcaption></figure>
+    <figure class="apps"><div aria-hidden="true"><svg class="u" style="--i:0" viewBox="0 0 20 20"><rect x="2" y="2" width="16" height="16" rx="4.500"/></svg><svg class="u" style="--i:10" viewBox="0 0 20 20"><rect x="2" y="2" width="16" height="16" rx="4.500"/></svg><svg class="u" style="--i:20" viewBox="0 0 20 20"><rect x="2" y="2" width="16" height="16" rx="4.500"/></svg><svg class="u" style="--i:30" viewBox="0 0 20 20"><rect x="2" y="2" width="16" height="16" rx="4.500"/></svg><svg class="u" style="--i:40" viewBox="0 0 20 20"><rect x="2" y="2" width="16" height="16" rx="4.500"/></svg><svg class="u" style="--i:50" viewBox="0 0 20 20"><rect x="2" y="2" width="16" height="16" rx="4.500"/></svg><svg class="u" style="--i:60" viewBox="0 0 20 20"><rect x="2" y="2" width="16" height="16" rx="4.500"/></svg><svg class="u" style="--i:70" viewBox="0 0 20 20"><rect x="2" y="2" width="16" height="16" rx="4.500"/></svg><svg class="u" style="--i:80" viewBox="0 0 20 20"><rect x="2" y="2" width="16" height="16" rx="4.500"/></svg><svg class="u" style="--i:90" viewBox="0 0 20 20"><rect x="2" y="2" width="16" height="16" rx="4.500"/></svg><span class="u plus" style="--i:100">+</span></div><figcaption><b>10+</b> shopping apps to order from</figcaption></figure>
+  </div>
+  <a class="btn btn-solid rv" href="work/kookar-ai.html">See how we changed it</a>
+</section>
+
+<section class="calls" aria-labelledby="calls-title">
+  <div class="wrap">
+    <div class="calls-copy">
+      <h2 class="rv" id="calls-title">Then the phone at my family’s business wouldn’t stop ringing</h2>
+      <p class="rv">We supply cement, steel and other building materials in Bihar. Customers kept calling with the same three questions, so I’m building a website that answers them first.</p>
+      <a class="btn rv" href="work/sahu-associates.html">See the catalogue idea</a>
+    </div>
+    <div class="ring" style="view-transition-name:art-sahu-associates">
+      <ul><li>Is it available?</li><li>Can you deliver it?</li><li>When?</li></ul>
+      <svg class="art " viewBox="0 0 480 340" role="img" aria-label="A sketch of a product catalogue with tiles for brands such as Tata Steel, SAIL and UltraTech"><rect class="c" x="50" y="24" width="380" height="296" rx="16"/><circle class="b" cx="76" cy="48" r="6"/><circle class="b" cx="96" cy="48" r="6"/><circle class="b" cx="116" cy="48" r="6"/><rect class="a" x="76" y="74" width="120" height="13" rx="6"/><g class="m-pop" style="--d:0.00"><rect class="tile" x="76" y="104" width="158" height="58" rx="9"/><text class="tl" x="155" y="140">Tata Steel</text></g><g class="m-pop" style="--d:0.09"><rect class="tile" x="246" y="104" width="158" height="58" rx="9"/><text class="tl" x="325" y="140">SAIL</text></g><g class="m-pop" style="--d:0.18"><rect class="tile" x="76" y="174" width="158" height="58" rx="9"/><text class="tl" x="155" y="210">UltraTech</text></g><g class="m-pop" style="--d:0.27"><rect class="tile" x="246" y="174" width="158" height="58" rx="9"/><text class="tl" x="325" y="210">Dalmia</text></g><g class="m-pop" style="--d:0.36"><rect class="tile" x="76" y="244" width="158" height="58" rx="9"/><text class="tl" x="155" y="280">ACC</text></g><g class="m-pop" style="--d:0.45"><rect class="tile" x="246" y="244" width="158" height="58" rx="9"/><text class="tl" x="325" y="280">Kamdhenu</text></g></svg>
+      <p>A sketch of the idea, not a screenshot. The site is in progress.</p>
+    </div>
+  </div>
+</section>
+
+<section class="scene how" aria-labelledby="how-title">
+  <div class="pin">
+    <div class="wrap">
+      <h2 id="how-title">How I go at a problem</h2>
+      <ol class="beats">
+        <li style="--k:0"><div class="beat-art"><svg class="art " viewBox="0 0 480 340" role="img" aria-label="A person with a tangle in their speech bubble"><path class="hr" d="M98 168q-6-76 50-76t50 76q0 44 12 66 4 14-14 16H100q-18-2-14-16 12-22 12-66z"/><path class="b" d="M60 330q0-88 62-100 26 22 52 0 62 12 62 100z"/><path class="sk" d="M132 190h32v36q10 4 12 5-28 26-56 0 2-1 12-5z"/><path class="neck" d="M132 200h32v8q-16 14-32 4z"/><ellipse class="sk" cx="148" cy="166" rx="36" ry="42"/><path class="hr" d="M110 158q0-48 40-48 38 0 36 48-22-8-34-28-12 20-42 28z"/><path class="limb hr" style="stroke-width:4" d="M128 163l12-6M170 163l-12-6M138 190q10-8 20 0"/><circle class="hr" cx="136" cy="170" r="3.200"/><circle class="hr" cx="162" cy="170" r="3.200"/><path class="wh" d="M268 40H440a22 22 0 0 1 22 22v96a22 22 0 0 1-22 22H290l-46 32 10-38a22 22 0 0 1-8-16V62a22 22 0 0 1 22-22z"/><path class="limb r" style="stroke-width:7" d="M276 112C306 112 316 78 334 84S326 142 304 134 304 78 344 80 370 142 340 140 316 100 348 92 398 88 390 122 356 122 370 104 410 112 432 112"/></svg></div><div class="beat-copy"><h3>I start with the person on the other end</h3><p>What’s frustrating them, and why.</p></div></li>
+        <li style="--k:1"><div class="beat-art"><svg class="art " viewBox="0 0 480 340" role="img" aria-label="A process map with one step circled"><rect class="wh" x="26" y="26" width="428" height="288" rx="16"/><path class="limb i" style="stroke-width:6" d="M84 96H190M190 96V170H300M300 170V96H396M300 170V244H396M84 96V244H190"/><path class="limb r" style="stroke-width:6" d="M190 170H300"/><circle class="i" cx="84" cy="96" r="19"/><circle class="i" cx="190" cy="96" r="19"/><circle class="b" cx="84" cy="244" r="19"/><circle class="b" cx="190" cy="244" r="19"/><circle class="i" cx="396" cy="96" r="19"/><circle class="i" cx="396" cy="244" r="19"/><circle class="r" cx="300" cy="170" r="19"/><path class="limb r dash" style="stroke-width:5" d="M300 128a42 42 0 1 1-1 0"/></svg></div><div class="beat-copy"><h3>Then I map how things really work</h3><p>I watch the real work from start to finish, time each step, and look for where it waits.</p></div></li>
+        <li style="--k:2"><div class="beat-art"><svg class="art " viewBox="0 0 480 340" role="img" aria-label="A path that splits three ways, with one chosen"><path class="limb wh" style="stroke-width:26" d="M60 310Q150 260 236 200M236 200Q280 120 236 44M236 200Q330 190 420 230"/><path class="limb i" style="stroke-width:26" d="M60 310Q150 260 236 200Q320 130 400 84"/><path class="limb i" style="stroke-width:14" d="M356 62l58 14-20 56"/><circle class="y" cx="236" cy="200" r="24"/></svg></div><div class="beat-copy"><h3>I make a call</h3><p>I write down what needs to change, clearly enough to build.</p></div></li>
+        <li style="--k:3"><div class="beat-art"><svg class="art " viewBox="0 0 480 340" role="img" aria-label="A tall bar next to a short one, and a tick"><path class="limb i" style="stroke-width:7" d="M50 296H330"/><rect class="r" x="82" y="70" width="76" height="222" rx="8"/><rect class="i" x="212" y="243" width="76" height="49" rx="8"/><path class="limb i dash" style="stroke-width:5" d="M174 74H288M250 84V222"/><path class="limb i" style="stroke-width:7" d="M236 210l14 16 14-16"/><circle class="y" cx="396" cy="170" r="54"/><path class="limb i" style="stroke-width:12" d="M370 172l18 20 36-42"/></svg></div><div class="beat-copy"><h3>And check whether it helped</h3><p>If something keeps breaking, I find the real cause and write it up so it doesn’t come back.</p></div></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<section class="outside" id="case-studies" aria-labelledby="outside-title">
+  <div class="wrap">
+    <h2 class="rv" id="outside-title">Five companies I took apart, from the outside</h2>
+    <p class="section-intro rv">I follow one order through a company, mark where I think it gets stuck, and say what I’d try. I haven’t worked with any of them. The facts are public and the ideas are untested.</p>
+  </div>
+  <ul class="stack wrap">
+    <li class="card light" style="--k:0">
+      <div class="card-copy">
+        <p class="card-name"><img class="logo-myntra" src="logos/myntra.png" width="240" height="75" alt="Myntra"></p>
+        <h3><a href="work/myntra.html">How could a shopper get the right size the first time?</a></h3>
+        <p>I’d put the help where the mistake happens: at the size buttons.</p>
+        <div class="mini"><svg viewBox="0 0 208 14" preserveAspectRatio="xMinYMid meet" aria-hidden="true"><path d="M7 7H201" class="la" stroke-width="1.5"/><circle cx="7.0" cy="7" r="4.5" class="a"/><circle cx="34.7" cy="7" r="4.5" class="a"/><circle cx="62.4" cy="7" r="6" class="r"/><circle cx="90.1" cy="7" r="4.5" class="a"/><circle cx="117.9" cy="7" r="4.5" class="a"/><circle cx="145.6" cy="7" r="4.5" class="a"/><circle cx="173.3" cy="7" r="6" class="r"/><circle cx="201.0" cy="7" r="4.5" class="a"/></svg>8 steps, 2 likely slow spots</div>
+      </div>
+      <div class="card-art" style="view-transition-name:art-myntra"><svg class="art " viewBox="0 0 480 340" role="img" aria-label="Two T-shirts both labelled M, one clearly larger than the other"><g transform="translate(135 180)"><path class="lr dash m-fade" transform="scale(1.24)" d="M-60-70L-25-85Q0-62 25-85L60-70 95-35 68-10 55-24V85H-55V-24L-68-10-95-35Z"/><g class="m-shrink"><path class="a" transform="scale(.9)" d="M-60-70L-25-85Q0-62 25-85L60-70 95-35 68-10 55-24V85H-55V-24L-68-10-95-35Z"/></g><text class="tc" y="22">M</text></g><g transform="translate(345 180)"><g class="m-shrink2"><path class="b" transform="scale(1.24)" d="M-60-70L-25-85Q0-62 25-85L60-70 95-35 68-10 55-24V85H-55V-24L-68-10-95-35Z"/></g><text class="ta" y="22">M</text></g></svg></div>
+    </li>
+    <li class="card dark" style="--k:1">
+      <div class="card-copy">
+        <p class="card-name"><img class="logo-innovist" src="logos/innovist.png" width="729" height="83" alt="Innovist"></p>
+        <h3><a href="work/innovist.html">What happens when one brand’s bestseller outruns a shared supply chain?</a></h3>
+        <p>One weekly view of demand and stock across every brand beats a separate plan for each.</p>
+        <div class="mini"><svg viewBox="0 0 208 14" preserveAspectRatio="xMinYMid meet" aria-hidden="true"><path d="M7 7H201" class="la" stroke-width="1.5"/><circle cx="7.0" cy="7" r="4.5" class="a"/><circle cx="45.8" cy="7" r="6" class="r"/><circle cx="84.6" cy="7" r="4.5" class="a"/><circle cx="123.4" cy="7" r="6" class="r"/><circle cx="162.2" cy="7" r="4.5" class="a"/><circle cx="201.0" cy="7" r="4.5" class="a"/></svg>6 steps, 2 likely slow spots</div>
+      </div>
+      <div class="card-art" style="view-transition-name:art-innovist"><svg class="art " viewBox="0 0 480 340" role="img" aria-label="Four bottles fed by one supply line, with one growing much taller than the rest"><path class="la" d="M40 306H440M84 306V272M184 306V272M284 306V272M384 306V272"/><g class=""><rect class="b" x="50" y="150" width="68" height="112" rx="12"/><rect class="b" x="69" y="124" width="30" height="22" rx="5"/><rect class="c" x="64" y="190" width="40" height="34" rx="4"/></g><g class=""><rect class="b" x="150" y="150" width="68" height="112" rx="12"/><rect class="b" x="169" y="124" width="30" height="22" rx="5"/><rect class="c" x="164" y="190" width="40" height="34" rx="4"/></g><g class="m-rise"><rect class="r" x="250" y="56" width="68" height="206" rx="12"/><rect class="r" x="269" y="30" width="30" height="22" rx="5"/><rect class="c" x="264" y="130" width="40" height="62" rx="4"/></g><g class=""><rect class="b" x="350" y="150" width="68" height="112" rx="12"/><rect class="b" x="369" y="124" width="30" height="22" rx="5"/><rect class="c" x="364" y="190" width="40" height="34" rx="4"/></g></svg></div>
+    </li>
+    <li class="card " style="--k:2">
+      <div class="card-copy">
+        <p class="card-name"><img class="logo-xportel" src="logos/xportel-dark.png" width="1200" height="304" alt="Xportel"></p>
+        <h3><a href="work/xportel.html">Where does a small exporter’s parcel sit and wait?</a></h3>
+        <p>Catching document errors before pickup saves more time than speeding up any later step.</p>
+        <div class="mini"><svg viewBox="0 0 208 14" preserveAspectRatio="xMinYMid meet" aria-hidden="true"><path d="M7 7H201" class="la" stroke-width="1.5"/><circle cx="7.0" cy="7" r="4.5" class="a"/><circle cx="39.3" cy="7" r="6" class="r"/><circle cx="71.7" cy="7" r="4.5" class="a"/><circle cx="104.0" cy="7" r="4.5" class="a"/><circle cx="136.3" cy="7" r="4.5" class="a"/><circle cx="168.7" cy="7" r="6" class="r"/><circle cx="201.0" cy="7" r="4.5" class="a"/></svg>7 steps, 2 likely slow spots</div>
+      </div>
+      <div class="card-art" style="view-transition-name:art-xportel"><svg class="art " viewBox="0 0 480 340" role="img" aria-label="A parcel travelling an arc from pickup to delivery, waiting at a red gap before the last mile"><path class="lb" d="M50 262Q240-30 430 262"/><path class="lr thick" pathLength="100" stroke-dasharray="0 64 13 100" d="M50 262Q240-30 430 262"/><circle class="a" cx="50" cy="262" r="13"/><circle class="a" cx="430" cy="262" r="13"/><g class="parcel m-travel"><rect class="a" x="-30" y="-26" width="60" height="52" rx="7"/><rect class="c" x="-8" y="-26" width="16" height="24"/><path class="lb" d="M8 14h12"/></g><text class="tl" x="50" y="304">Pickup</text><text class="tl" x="430" y="304">Delivered</text></svg></div>
+    </li>
+    <li class="card light" style="--k:3">
+      <div class="card-copy">
+        <p class="card-name"><img class="logo-avent" src="logos/avent.svg" width="40" height="40" alt=""><span>Avent</span></p>
+        <h3><a href="work/avent.html">When should a person check an AI sales rep’s quote?</a></h3>
+        <p>If people review only the matches the AI is unsure about, they check less and catch more.</p>
+        <div class="mini"><svg viewBox="0 0 208 14" preserveAspectRatio="xMinYMid meet" aria-hidden="true"><path d="M7 7H201" class="la" stroke-width="1.5"/><circle cx="7.0" cy="7" r="4.5" class="a"/><circle cx="45.8" cy="7" r="6" class="r"/><circle cx="84.6" cy="7" r="4.5" class="a"/><circle cx="123.4" cy="7" r="6" class="r"/><circle cx="162.2" cy="7" r="4.5" class="a"/><circle cx="201.0" cy="7" r="4.5" class="a"/></svg>6 steps, 2 likely slow spots</div>
+      </div>
+      <div class="card-art" style="view-transition-name:art-avent"><svg class="art " viewBox="0 0 480 340" role="img" aria-label="A quote with three matched parts, one of them flagged for a person to check"><rect class="c" x="92" y="30" width="296" height="284" rx="14"/><rect class="a" x="116" y="54" width="92" height="14" rx="7"/><path class="a" d="M128 103h14v18h-14z"/><path class="la" d="M142 112h26M150 107v10M158 107v10"/><rect class="b" x="186" y="106" width="86" height="12" rx="6"/><path class="la m-pop" d="m328 112 7 8 14-16"/><rect class="lr m-fade" x="112" y="146" width="256" height="52" rx="8"/><path class="a" d="M128 163h14v18h-14z"/><path class="la" d="M142 172h26M150 167v10M158 167v10"/><rect class="b" x="186" y="166" width="64" height="12" rx="6"/><g class="m-pop" style="--d:.3"><circle class="r" cx="338" cy="172" r="17"/><text class="tc sm" x="338" y="180">?</text></g><path class="a" d="M128 223h14v18h-14z"/><path class="la" d="M142 232h26M150 227v10M158 227v10"/><rect class="b" x="186" y="226" width="98" height="12" rx="6"/><path class="la m-pop" d="m328 232 7 8 14-16"/></svg></div>
+    </li>
+    <li class="card dark" style="--k:4">
+      <div class="card-copy">
+        <p class="card-name"><img class="logo-koyal" src="logos/koyal.svg" width="418" height="143" alt="Koyal"></p>
+        <h3><a href="work/koyal.html">How do you stop a filmmaker reshooting the same AI scene?</a></h3>
+        <p>Telling creators why a shot failed cuts reshoots more than switching models does.</p>
+        <div class="mini"><svg viewBox="0 0 208 14" preserveAspectRatio="xMinYMid meet" aria-hidden="true"><path d="M7 7H201" class="la" stroke-width="1.5"/><circle cx="7.0" cy="7" r="4.5" class="a"/><circle cx="39.3" cy="7" r="4.5" class="a"/><circle cx="71.7" cy="7" r="4.5" class="a"/><circle cx="104.0" cy="7" r="4.5" class="a"/><circle cx="136.3" cy="7" r="6" class="r"/><circle cx="168.7" cy="7" r="6" class="r"/><circle cx="201.0" cy="7" r="4.5" class="a"/></svg>7 steps, 2 likely slow spots</div>
+      </div>
+      <div class="card-art" style="view-transition-name:art-koyal"><svg class="art clip" viewBox="0 0 480 340" role="img" aria-label="A film strip where one frame does not match the others and is being shot again"><g class="m-strip"><rect class="b" x="-110" y="78" width="720" height="184"/><rect class="hole" x="-90" y="88" width="16" height="10" rx="3"/><rect class="hole" x="-90" y="242" width="16" height="10" rx="3"/><rect class="hole" x="-58" y="88" width="16" height="10" rx="3"/><rect class="hole" x="-58" y="242" width="16" height="10" rx="3"/><rect class="hole" x="-26" y="88" width="16" height="10" rx="3"/><rect class="hole" x="-26" y="242" width="16" height="10" rx="3"/><rect class="hole" x="6" y="88" width="16" height="10" rx="3"/><rect class="hole" x="6" y="242" width="16" height="10" rx="3"/><rect class="hole" x="38" y="88" width="16" height="10" rx="3"/><rect class="hole" x="38" y="242" width="16" height="10" rx="3"/><rect class="hole" x="70" y="88" width="16" height="10" rx="3"/><rect class="hole" x="70" y="242" width="16" height="10" rx="3"/><rect class="hole" x="102" y="88" width="16" height="10" rx="3"/><rect class="hole" x="102" y="242" width="16" height="10" rx="3"/><rect class="hole" x="134" y="88" width="16" height="10" rx="3"/><rect class="hole" x="134" y="242" width="16" height="10" rx="3"/><rect class="hole" x="166" y="88" width="16" height="10" rx="3"/><rect class="hole" x="166" y="242" width="16" height="10" rx="3"/><rect class="hole" x="198" y="88" width="16" height="10" rx="3"/><rect class="hole" x="198" y="242" width="16" height="10" rx="3"/><rect class="hole" x="230" y="88" width="16" height="10" rx="3"/><rect class="hole" x="230" y="242" width="16" height="10" rx="3"/><rect class="hole" x="262" y="88" width="16" height="10" rx="3"/><rect class="hole" x="262" y="242" width="16" height="10" rx="3"/><rect class="hole" x="294" y="88" width="16" height="10" rx="3"/><rect class="hole" x="294" y="242" width="16" height="10" rx="3"/><rect class="hole" x="326" y="88" width="16" height="10" rx="3"/><rect class="hole" x="326" y="242" width="16" height="10" rx="3"/><rect class="hole" x="358" y="88" width="16" height="10" rx="3"/><rect class="hole" x="358" y="242" width="16" height="10" rx="3"/><rect class="hole" x="390" y="88" width="16" height="10" rx="3"/><rect class="hole" x="390" y="242" width="16" height="10" rx="3"/><rect class="hole" x="422" y="88" width="16" height="10" rx="3"/><rect class="hole" x="422" y="242" width="16" height="10" rx="3"/><rect class="hole" x="454" y="88" width="16" height="10" rx="3"/><rect class="hole" x="454" y="242" width="16" height="10" rx="3"/><rect class="hole" x="486" y="88" width="16" height="10" rx="3"/><rect class="hole" x="486" y="242" width="16" height="10" rx="3"/><rect class="hole" x="518" y="88" width="16" height="10" rx="3"/><rect class="hole" x="518" y="242" width="16" height="10" rx="3"/><rect class="hole" x="550" y="88" width="16" height="10" rx="3"/><rect class="hole" x="550" y="242" width="16" height="10" rx="3"/><rect class="hole" x="582" y="88" width="16" height="10" rx="3"/><rect class="hole" x="582" y="242" width="16" height="10" rx="3"/><g transform="translate(-70 112)"><rect class="c" width="112" height="116" rx="8"/><circle class="a" cx="56" cy="46" r="20"/><path class="a" d="M20 116q4-42 36-42t36 42z"/></g><g transform="translate(60 112)"><rect class="c" width="112" height="116" rx="8"/><circle class="a" cx="56" cy="46" r="20"/><path class="a" d="M20 116q4-42 36-42t36 42z"/></g><g transform="translate(190 112)"><rect class="c" width="112" height="116" rx="8"/><circle class="r" cx="66" cy="46" r="20"/><path class="r" d="M28 116q4-42 38-42t38 42z"/></g><g transform="translate(320 112)"><rect class="c" width="112" height="116" rx="8"/><circle class="a" cx="56" cy="46" r="20"/><path class="a" d="M20 116q4-42 36-42t36 42z"/></g><g transform="translate(450 112)"><rect class="c" width="112" height="116" rx="8"/><circle class="a" cx="56" cy="46" r="20"/><path class="a" d="M20 116q4-42 36-42t36 42z"/></g></g><path class="lr m-fade" d="M214 56a38 24 0 1 1 26 14M240 70l-4-15M240 70l15-5"/></svg></div>
+    </li>
+  </ul>
+</section>
+
+<section class="wrap off" id="about" aria-labelledby="off-title">
+  <h2 class="rv" id="off-title">Away from the spreadsheet</h2>
+  <ul class="tiles">
+    <li class="tile rv wide t-shot"><div><svg class="art " viewBox="0 0 640 330" role="img" aria-label="An athlete putting the shot, with a third-place medal"><path class="field" d="M0 270H640V330H0z"/><path class="lc" d="M210 288 640 276M210 296 640 322"/><path class="lc dash" d="M420 284v24M510 281v34M596 278v44"/><ellipse class="c" cx="118" cy="288" rx="86" ry="13"/><path class="lc dash" d="M222 46Q380-40 500 284"/><path class="limb i" style="stroke-width:27" d="M118 188L92 236"/><path class="limb sk" style="stroke-width:15" d="M92 236L62 280"/><path class="limb i" style="stroke-width:11" d="M54 282h18"/><path class="limb i" style="stroke-width:27" d="M120 188L160 226"/><path class="limb sk" style="stroke-width:15" d="M160 226L168 278"/><path class="limb i" style="stroke-width:11" d="M164 280h20"/><path class="limb sk" style="stroke-width:14" d="M136 124L106 142 100 172"/><path class="limb y" style="stroke-width:36" d="M120 184L138 128"/><path class="hr" d="M136 74q-26-6-40 16 18-2 32 10z"/><path class="limb sk" style="stroke-width:13" d="M145 108v10"/><circle class="sk" cx="150" cy="90" r="20"/><path class="hr" d="M130 92q-4-26 20-26 18 0 20 18-16 0-26-6-4 10-14 14z"/><circle class="hr" cx="151.0" cy="90.0" r="2.1"/><circle class="hr" cx="163.0" cy="90.0" r="2.1"/><path class="limb hr" style="stroke-width:2.200" d="M152.0 99.0q4.0 4.0 8.0 0"/><path class="limb sk" style="stroke-width:15" d="M144 126L184 100 212 64"/><circle class="sk" cx="215" cy="60" r="9"/><ellipse class="dust m-pop" style="--d:.7" cx="500" cy="296" rx="30" ry="7"/><g class="shotball m-throw"><circle class="i" r="17"/><circle class="shine" cx="-5" cy="-6" r="4"/></g><g class="m-drop"><path class="i" d="M548 0h22l14 62h-20z"/><path class="b" d="M612 0h-22l-26 62h20z"/><circle class="bronze" cx="574" cy="86" r="31"/><circle class="bronze-in" cx="574" cy="86" r="23"/><text class="tl on" x="574" y="94">3rd</text></g></svg></div><h3>Throws things, far</h3><p>Third prize in shot put at the CISCE National Sports &amp; Games, 2022.</p></li>
+    <li class="tile rv t-kathak"><div><svg class="art " viewBox="0 0 340 330" role="img" aria-label="A Kathak dancer mid-spin, skirt flared, with bells at her ankles"><g class="m-spin"><path class="limb wh" style="stroke-width:4;opacity:.8" stroke-dasharray="90 60" d="M14 292a156 24 0 0 0 312 0 156 24 0 0 0-312 0"/></g><path class="limb sk" style="stroke-width:13" d="M154 268V296"/><path class="limb sk" style="stroke-width:10" d="M152 300h12"/><circle class="y" cx="147" cy="286" r="4"/><circle class="y" cx="154" cy="286" r="4"/><circle class="y" cx="161" cy="286" r="4"/><circle class="y" cx="147" cy="294" r="4"/><circle class="y" cx="154" cy="294" r="4"/><circle class="y" cx="161" cy="294" r="4"/><path class="limb sk" style="stroke-width:13" d="M188 268V300"/><path class="limb sk" style="stroke-width:10" d="M186 304h12"/><circle class="y" cx="181" cy="290" r="4"/><circle class="y" cx="188" cy="290" r="4"/><circle class="y" cx="195" cy="290" r="4"/><circle class="y" cx="181" cy="298" r="4"/><circle class="y" cx="188" cy="298" r="4"/><circle class="y" cx="195" cy="298" r="4"/><g class="m-twirl"><path class="i" d="M150 152H190C206 188 292 204 320 246C330 270 292 266 264 276 236 288 208 270 170 280 132 270 106 288 76 276 48 266 10 270 20 246 48 204 134 188 150 152Z"/><path class="limb y" style="stroke-width:7" d="M27 238C22 258 52 253 80 263 108 274 134 257 170 267 206 257 232 274 260 263 288 253 318 258 313 238"/><path class="limb wh" style="stroke-width:2.500;opacity:.55" d="M156 166Q120 210 84 250M163 168Q142 214 128 256M170 168V254M177 168Q198 214 212 256M184 166Q220 210 256 250"/></g><g class="m-lean"><path class="limb hr" style="stroke-width:10" d="M184 98Q226 128 238 178"/><path class="limb y" style="stroke-width:9" d="M239 180l3 12"/><path class="limb sk" style="stroke-width:13" d="M156 122Q112 142 74 112"/><path class="limb b" style="stroke-width:17" d="M156 122Q138 132 122 132"/><path class="limb sk" style="stroke-width:5" d="M74 112l-14-12M74 112l-17-3M73 111l-7-17"/><path class="limb y" style="stroke-width:4" d="M84 112l-3 9M91 116l-3 9"/><path class="limb sk" style="stroke-width:13" d="M186 122Q232 98 208 42"/><path class="limb b" style="stroke-width:17" d="M186 122Q206 114 213 98"/><path class="limb sk" style="stroke-width:5" d="M208 42l-12-13M208 42l-1-19M208 42l10-14"/><path class="limb y" style="stroke-width:4" d="M206 56l13-4M209 64l13-4"/><path class="b" d="M149 116q21-9 42 0l-3 44h-36z"/><path class="limb wh" style="stroke-width:11" d="M186 118Q176 150 148 160Q100 172 62 158"/><path class="limb sk" style="stroke-width:12" d="M170 104v12"/><circle class="hr" cx="187" cy="80" r="14"/><ellipse class="sk" cx="169" cy="84" rx="18" ry="21"/><path class="hr" d="M149 86q-3-27 21-27 21 0 20 25-12-6-19-17-7 12-22 19z"/><circle class="y" cx="168" cy="68" r="3"/><circle class="y" cx="186" cy="94" r="3.500"/><path class="limb hr" style="stroke-width:2.200" d="M157 84q4 3 8 0M172 84q4 3 8 0M163 95q5 4 10 0"/><circle class="r" cx="168" cy="77" r="1.800"/></g></svg></div><h3>Trained in Kathak</h3><p>Completed my Kathak degree with 95%.</p></li>
+    <li class="tile rv t-hack"><div><svg class="art " viewBox="0 0 340 330" role="img" aria-label="Someone coding on a laptop through the night, with a 24-hour clock and dawn at the window"><rect class="night2" x="212" y="28" width="104" height="112" rx="8"/><svg x="212" y="28" width="104" height="112" viewBox="212 28 104 112"><circle class="wh" cx="236" cy="52" r="1.800"/><circle class="wh" cx="252" cy="86" r="1.800"/><circle class="wh" cx="300" cy="62" r="1.800"/><circle class="wh" cx="284" cy="104" r="1.800"/><circle class="wh" cx="228" cy="104" r="1.800"/><g class="m-moon"><circle class="moon" cx="286" cy="60" r="15"/><circle class="night2" cx="293" cy="55" r="13"/></g><g class="m-sun"><circle class="y" cx="264" cy="142" r="30"/></g></svg><path class="frame" d="M212 28h104v112H212zM264 28v112"/><rect class="clockface" x="26" y="34" width="118" height="54" rx="9"/><text class="digits" x="85" y="72">24:00</text><path class="limb b m-type" style="stroke-width:7;--d:0.00" d="M30 118h34"/><path class="limb y m-type" style="stroke-width:7;--d:0.22" d="M76 118h48"/><path class="limb wh m-type" style="stroke-width:7;--d:0.44" d="M44 138h56"/><path class="limb b m-type" style="stroke-width:7;--d:0.66" d="M44 158h30"/><path class="limb wh m-type" style="stroke-width:7;--d:0.88" d="M86 158h26"/><path class="limb y m-type" style="stroke-width:7;--d:1.10" d="M30 178h44"/><path class="b" d="M92 276q2-76 78-76t78 76z"/><path class="hr" d="M138 158q-4-42 32-42t32 42l4 46q-14 6-20-2h-32q-6 8-20 2z"/><path class="sk" d="M159 176h22v30h-22z"/><path class="neck" d="M159 184h22v5q-11 9-22 3z"/><ellipse class="sk" cx="170" cy="160" rx="24" ry="28"/><path class="hr" d="M144 158q0-34 28-34 24 0 24 32-20-4-28-18-6 14-24 20z"/><circle class="hr" cx="161.1" cy="162.0" r="2.4"/><circle class="hr" cx="174.9" cy="162.0" r="2.4"/><path class="limb hr" style="stroke-width:2.200" d="M163.4 172.2q4.6 4.6 9.2 0"/><path class="limb wh" style="stroke-width:6" d="M141 164q-4-52 29-52t29 52"/><rect class="y" x="134" y="154" width="13" height="26" rx="6"/><rect class="y" x="193" y="154" width="13" height="26" rx="6"/><rect class="lid" x="104" y="204" width="132" height="84" rx="9"/><path class="limb i" style="stroke-width:6" d="M152 232l-15 14 15 14M188 232l15 14-15 14M176 228l-12 36"/><rect class="y" x="0" y="286" width="340" height="44"/><rect class="lid" x="88" y="284" width="164" height="9" rx="4"/><path class="wh" d="M272 250h36v28a8 8 0 0 1-8 8h-20a8 8 0 0 1-8-8z"/><path class="limb wh" style="stroke-width:5" d="M308 258q14 0 12 10t-13 10"/><path class="limb wh m-steam" style="stroke-width:4;opacity:.7" d="M282 240q-6-8 0-15t0-14M297 240q-6-8 0-15t0-14"/></svg></div><h3>Helped run a hackathon</h3><p>Volunteer and organiser for a 24-hour event at college, 2025.</p></li>
+    <li class="tile rv t-book"><div><svg class="art " viewBox="0 0 340 330" role="img" aria-label="A tutor and a child with an open book in front of a chalkboard"><rect class="i" x="70" y="22" width="200" height="112" rx="8"/><g class="m-chalk"><path class="limb wh" style="stroke-width:4" d="M100 104V70l24-20 24 20v34zM118 104V86h12v18"/><circle class="limb y" style="stroke-width:4" cx="208" cy="70" r="14"/><path class="limb y" style="stroke-width:4" d="M208 46v-6M208 100v-6M184 70h-6M238 70h-6M191 53l-4-4M229 91l-4-4M225 53l4-4M187 91l4-4"/></g><path class="hr" d="M66 176q-6-60 38-60t40 58l8 66H60z"/><path class="b" d="M50 286q0-78 54-78t54 78z"/><path class="sk" d="M94 180h22v26q6 3 8 4-19 17-38 0 2-1 8-4z"/><path class="neck" d="M94 188h22v5q-11 9-22 3z"/><ellipse class="sk" cx="105" cy="164" rx="25" ry="29"/><path class="hr" d="M78 166q-2-42 28-42 27 0 26 36-14-6-24-20-8 18-30 26z"/><circle class="hr" cx="106.1" cy="166.0" r="2.4"/><circle class="hr" cx="119.9" cy="166.0" r="2.4"/><path class="limb hr" style="stroke-width:2.200" d="M106.4 176.2q4.6 4.6 9.2 0"/><path class="limb b" style="stroke-width:17" d="M138 236L168 270"/><path class="limb sk" style="stroke-width:12" d="M168 270l14 4"/><path class="y" d="M206 288q0-56 40-56t40 56z"/><path class="limb sk" style="stroke-width:14" d="M246 222v14"/><circle class="sk" cx="246" cy="200" r="23"/><path class="hr" d="M223 202q-3-32 24-32 24 0 23 30-24 2-32-10-4 8-15 12z"/><circle class="hr" cx="231.0" cy="202.0" r="2.1"/><circle class="hr" cx="243.0" cy="202.0" r="2.1"/><path class="limb hr" style="stroke-width:2.200" d="M235.0 211.0q4.0 4.0 8.0 0"/><g class="m-wave"><path class="limb sk" style="stroke-width:14" d="M276 252L298 214 296 184"/><path class="limb sk" style="stroke-width:5" d="M296 182l-6-10M296 182l1-13M296 182l8-9"/><path class="limb y" style="stroke-width:17" d="M274 254l10-17"/></g><path class="desk" d="M0 286H340v44H0z"/><g class="m-openl"><path class="wh" d="M178 268q-26-10-52 0v26q26-10 52 0z"/></g><g class="m-openr"><path class="wh" d="M178 268q26-10 52 0v26q-26-10-52 0z"/></g><path class="limb b" style="stroke-width:3" d="M136 274q17-5 32 0M136 283q17-5 32 0M188 274q17-5 32 0M188 283q17-5 32 0M178 268v26"/></svg></div><h3>Teaches</h3><p>Tutoring and child-rights outreach with Relearn Foundation, June 2024.</p></li>
+    <li class="tile rv t-horn"><div><svg class="art " viewBox="0 0 340 330" role="img" aria-label="Someone with a megaphone in front of a campaign poster"><g class="m-drop"><rect class="wh" x="196" y="28" width="118" height="150" rx="8" transform="rotate(5 255 103)"/><g transform="rotate(5 255 103)"><path class="y" d="M255 48l9 19 21-3-12 17 12 17-21-3-9 19-9-19-21 3 12-17-12-17 21 3z"/><path class="limb i" style="stroke-width:8" d="M224 134h62M236 152h38"/></g></g><path class="limb i" style="stroke-width:40" d="M84 300V252"/><path class="limb i" style="stroke-width:30" d="M62 330V296M108 330V296"/><path class="limb wh" style="stroke-width:62" d="M85 196V262"/><path class="limb sk" style="stroke-width:17" d="M85 152v22"/><path class="hr" d="M60 122q-26 14-18 62 14-4 24-20z"/><circle class="sk" cx="87" cy="126" r="28"/><path class="hr" d="M58 130q-6-38 29-38 27 0 28 25-24 2-36-6-6 16-21 19z"/><circle class="hr" cx="100" cy="126" r="2.500"/><ellipse class="mouth" cx="104" cy="140" rx="5" ry="6"/><path class="limb sk" style="stroke-width:17" d="M62 196L52 240 74 262"/><g class="m-lift"><path class="limb sk" style="stroke-width:17" d="M106 194L140 206 148 168"/><path class="i" d="M126 138h16l52-28v78l-52-28h-16a8 8 0 0 1-8-8v-6a8 8 0 0 1 8-8z"/><path class="y" d="M190 106h10v86h-10z"/></g><g class="m-pop" style="--d:.5"><path class="limb i" style="stroke-width:7" d="M216 206l22 12M212 224l16 22M222 188l24 2"/></g></svg></div><h3>Runs the campaign</h3><p>Led an original advertising project at college, from planning to delivery.</p></li>
+  </ul>
+</section>
+
+<section class="wrap path" id="experience" aria-labelledby="path-title">
+  <h2 class="rv" id="path-title">How I got here</h2>
+  <ol>
+    <li class="rv"><p class="when">2023 to 2026</p><div><h3>I studied people first</h3><p>A BBA in Human Resource Management at Lovely Professional University.</p></div></li>
+    <li class="rv"><p class="when">Summer 2025</p><div><h3>Then I helped hire them</h3><p>As an HR intern at Eduvizo I read 50+ applications, set up 15+ interviews and helped 10+ new interns settle in.</p></div></li>
+    <li class="rv"><p class="when">Apr to Sep 2026</p><div><h3>Then I learned how AI products break</h3><p>Product operations at Kookar AI, between the households using it and the engineers building it.</p></div></li>
+    <li class="rv now"><p class="when">Now</p><div><h3>I’m helping the family business grow</h3><p>At Sahu Associates I work with 10+ brands, including Tata Steel, SAIL, UltraTech, Dalmia and ACC, and alongside our sales team. I’m also taking Google’s AI in Research and Insights course on Coursera.</p></div></li>
+  </ol>
+  <p class="rv">The formal version is in <a href="resume.pdf">my resume</a>.</p>
+</section>
+</main>
+<section class="contact" id="contact" aria-labelledby="contact-title">
+  <div class="wrap">
+    <h2 class="rv" id="contact-title">What’s getting stuck where you work?</h2>
+    <p class="rv">I’m looking for a role in product or AI operations. Tell me about it.</p>
+    <a class="mail rv" href="mailto:jayshvipriya1109@gmail.com">jayshvipriya1109@gmail.com</a>
+    <div class="links"><a href="https://www.linkedin.com/in/jayshvi-p-802176303">LinkedIn</a><a href="resume.pdf">Resume (PDF)</a></div>
+    <footer>© 2026 Jayshvi Priya Sahu</footer>
+  </div>
+</section>
 </body>
 </html>
